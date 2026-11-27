@@ -1,0 +1,1306 @@
+dimension,series,year,quarter,period,date,index
+National,National,2005,1,2005 Q1,2005-01-01,48.47
+Condition,New homes,2005,1,2005 Q1,2005-01-01,48.19
+Condition,Used homes,2005,1,2005 Q1,2005-01-01,48.77
+Housing type,Single-family house,2005,1,2005 Q1,2005-01-01,49.08
+Housing type,Condo / apartment,2005,1,2005 Q1,2005-01-01,47.8
+Price tier,Affordable (economy & social),2005,1,2005 Q1,2005-01-01,55.0
+Price tier,Mid-range & residential,2005,1,2005 Q1,2005-01-01,44.71
+Metro area,Mexico City metro,2005,1,2005 Q1,2005-01-01,38.64
+Metro area,Guadalajara metro,2005,1,2005 Q1,2005-01-01,55.28
+Metro area,Monterrey metro,2005,1,2005 Q1,2005-01-01,50.89
+Metro area,Puebla-Tlaxcala metro,2005,1,2005 Q1,2005-01-01,50.39
+Metro area,Toluca metro,2005,1,2005 Q1,2005-01-01,47.14
+Metro area,Tijuana metro,2005,1,2005 Q1,2005-01-01,53.09
+Metro area,León metro,2005,1,2005 Q1,2005-01-01,52.71
+Metro area,Querétaro metro,2005,1,2005 Q1,2005-01-01,48.22
+National,National,2005,2,2005 Q2,2005-04-01,50.15
+Condition,New homes,2005,2,2005 Q2,2005-04-01,49.66
+Condition,Used homes,2005,2,2005 Q2,2005-04-01,50.72
+Housing type,Single-family house,2005,2,2005 Q2,2005-04-01,50.72
+Housing type,Condo / apartment,2005,2,2005 Q2,2005-04-01,49.52
+Price tier,Affordable (economy & social),2005,2,2005 Q2,2005-04-01,56.33
+Price tier,Mid-range & residential,2005,2,2005 Q2,2005-04-01,46.6
+Metro area,Mexico City metro,2005,2,2005 Q2,2005-04-01,40.57
+Metro area,Guadalajara metro,2005,2,2005 Q2,2005-04-01,56.71
+Metro area,Monterrey metro,2005,2,2005 Q2,2005-04-01,52.7
+Metro area,Puebla-Tlaxcala metro,2005,2,2005 Q2,2005-04-01,51.71
+Metro area,Toluca metro,2005,2,2005 Q2,2005-04-01,50.03
+Metro area,Tijuana metro,2005,2,2005 Q2,2005-04-01,54.59
+Metro area,León metro,2005,2,2005 Q2,2005-04-01,54.6
+Metro area,Querétaro metro,2005,2,2005 Q2,2005-04-01,51.11
+National,National,2005,3,2005 Q3,2005-07-01,51.1
+Condition,New homes,2005,3,2005 Q3,2005-07-01,50.57
+Condition,Used homes,2005,3,2005 Q3,2005-07-01,51.73
+Housing type,Single-family house,2005,3,2005 Q3,2005-07-01,51.62
+Housing type,Condo / apartment,2005,3,2005 Q3,2005-07-01,50.52
+Price tier,Affordable (economy & social),2005,3,2005 Q3,2005-07-01,57.08
+Price tier,Mid-range & residential,2005,3,2005 Q3,2005-07-01,47.67
+Metro area,Mexico City metro,2005,3,2005 Q3,2005-07-01,41.89
+Metro area,Guadalajara metro,2005,3,2005 Q3,2005-07-01,57.53
+Metro area,Monterrey metro,2005,3,2005 Q3,2005-07-01,53.72
+Metro area,Puebla-Tlaxcala metro,2005,3,2005 Q3,2005-07-01,52.59
+Metro area,Toluca metro,2005,3,2005 Q3,2005-07-01,51.31
+Metro area,Tijuana metro,2005,3,2005 Q3,2005-07-01,55.38
+Metro area,León metro,2005,3,2005 Q3,2005-07-01,54.91
+Metro area,Querétaro metro,2005,3,2005 Q3,2005-07-01,52.08
+National,National,2005,4,2005 Q4,2005-10-01,50.99
+Condition,New homes,2005,4,2005 Q4,2005-10-01,50.2
+Condition,Used homes,2005,4,2005 Q4,2005-10-01,51.96
+Housing type,Single-family house,2005,4,2005 Q4,2005-10-01,51.34
+Housing type,Condo / apartment,2005,4,2005 Q4,2005-10-01,50.6
+Price tier,Affordable (economy & social),2005,4,2005 Q4,2005-10-01,57.27
+Price tier,Mid-range & residential,2005,4,2005 Q4,2005-10-01,47.39
+Metro area,Mexico City metro,2005,4,2005 Q4,2005-10-01,41.77
+Metro area,Guadalajara metro,2005,4,2005 Q4,2005-10-01,57.38
+Metro area,Monterrey metro,2005,4,2005 Q4,2005-10-01,53.56
+Metro area,Puebla-Tlaxcala metro,2005,4,2005 Q4,2005-10-01,52.4
+Metro area,Toluca metro,2005,4,2005 Q4,2005-10-01,51.12
+Metro area,Tijuana metro,2005,4,2005 Q4,2005-10-01,55.66
+Metro area,León metro,2005,4,2005 Q4,2005-10-01,54.67
+Metro area,Querétaro metro,2005,4,2005 Q4,2005-10-01,52.07
+National,National,2006,1,2006 Q1,2006-01-01,52.09
+Condition,New homes,2006,1,2006 Q1,2006-01-01,51.26
+Condition,Used homes,2006,1,2006 Q1,2006-01-01,53.1
+Housing type,Single-family house,2006,1,2006 Q1,2006-01-01,52.45
+Housing type,Condo / apartment,2006,1,2006 Q1,2006-01-01,51.69
+Price tier,Affordable (economy & social),2006,1,2006 Q1,2006-01-01,58.4
+Price tier,Mid-range & residential,2006,1,2006 Q1,2006-01-01,48.46
+Metro area,Mexico City metro,2006,1,2006 Q1,2006-01-01,42.67
+Metro area,Guadalajara metro,2006,1,2006 Q1,2006-01-01,58.65
+Metro area,Monterrey metro,2006,1,2006 Q1,2006-01-01,54.72
+Metro area,Puebla-Tlaxcala metro,2006,1,2006 Q1,2006-01-01,53.75
+Metro area,Toluca metro,2006,1,2006 Q1,2006-01-01,51.78
+Metro area,Tijuana metro,2006,1,2006 Q1,2006-01-01,57.1
+Metro area,León metro,2006,1,2006 Q1,2006-01-01,56.11
+Metro area,Querétaro metro,2006,1,2006 Q1,2006-01-01,53.24
+National,National,2006,2,2006 Q2,2006-04-01,53.46
+Condition,New homes,2006,2,2006 Q2,2006-04-01,52.6
+Condition,Used homes,2006,2,2006 Q2,2006-04-01,54.5
+Housing type,Single-family house,2006,2,2006 Q2,2006-04-01,53.74
+Housing type,Condo / apartment,2006,2,2006 Q2,2006-04-01,53.14
+Price tier,Affordable (economy & social),2006,2,2006 Q2,2006-04-01,60.03
+Price tier,Mid-range & residential,2006,2,2006 Q2,2006-04-01,49.68
+Metro area,Mexico City metro,2006,2,2006 Q2,2006-04-01,43.81
+Metro area,Guadalajara metro,2006,2,2006 Q2,2006-04-01,60.48
+Metro area,Monterrey metro,2006,2,2006 Q2,2006-04-01,56.14
+Metro area,Puebla-Tlaxcala metro,2006,2,2006 Q2,2006-04-01,55.5
+Metro area,Toluca metro,2006,2,2006 Q2,2006-04-01,53.11
+Metro area,Tijuana metro,2006,2,2006 Q2,2006-04-01,58.97
+Metro area,León metro,2006,2,2006 Q2,2006-04-01,57.29
+Metro area,Querétaro metro,2006,2,2006 Q2,2006-04-01,54.54
+National,National,2006,3,2006 Q3,2006-07-01,54.26
+Condition,New homes,2006,3,2006 Q3,2006-07-01,53.44
+Condition,Used homes,2006,3,2006 Q3,2006-07-01,55.26
+Housing type,Single-family house,2006,3,2006 Q3,2006-07-01,54.49
+Housing type,Condo / apartment,2006,3,2006 Q3,2006-07-01,54.0
+Price tier,Affordable (economy & social),2006,3,2006 Q3,2006-07-01,61.07
+Price tier,Mid-range & residential,2006,3,2006 Q3,2006-07-01,50.34
+Metro area,Mexico City metro,2006,3,2006 Q3,2006-07-01,44.41
+Metro area,Guadalajara metro,2006,3,2006 Q3,2006-07-01,61.67
+Metro area,Monterrey metro,2006,3,2006 Q3,2006-07-01,56.7
+Metro area,Puebla-Tlaxcala metro,2006,3,2006 Q3,2006-07-01,56.59
+Metro area,Toluca metro,2006,3,2006 Q3,2006-07-01,53.7
+Metro area,Tijuana metro,2006,3,2006 Q3,2006-07-01,60.42
+Metro area,León metro,2006,3,2006 Q3,2006-07-01,58.16
+Metro area,Querétaro metro,2006,3,2006 Q3,2006-07-01,55.34
+National,National,2006,4,2006 Q4,2006-10-01,54.54
+Condition,New homes,2006,4,2006 Q4,2006-10-01,53.87
+Condition,Used homes,2006,4,2006 Q4,2006-10-01,55.35
+Housing type,Single-family house,2006,4,2006 Q4,2006-10-01,54.89
+Housing type,Condo / apartment,2006,4,2006 Q4,2006-10-01,54.17
+Price tier,Affordable (economy & social),2006,4,2006 Q4,2006-10-01,61.03
+Price tier,Mid-range & residential,2006,4,2006 Q4,2006-10-01,50.83
+Metro area,Mexico City metro,2006,4,2006 Q4,2006-10-01,44.82
+Metro area,Guadalajara metro,2006,4,2006 Q4,2006-10-01,61.89
+Metro area,Monterrey metro,2006,4,2006 Q4,2006-10-01,57.07
+Metro area,Puebla-Tlaxcala metro,2006,4,2006 Q4,2006-10-01,57.15
+Metro area,Toluca metro,2006,4,2006 Q4,2006-10-01,54.03
+Metro area,Tijuana metro,2006,4,2006 Q4,2006-10-01,60.87
+Metro area,León metro,2006,4,2006 Q4,2006-10-01,58.55
+Metro area,Querétaro metro,2006,4,2006 Q4,2006-10-01,55.64
+National,National,2007,1,2007 Q1,2007-01-01,55.97
+Condition,New homes,2007,1,2007 Q1,2007-01-01,55.3
+Condition,Used homes,2007,1,2007 Q1,2007-01-01,56.76
+Housing type,Single-family house,2007,1,2007 Q1,2007-01-01,56.4
+Housing type,Condo / apartment,2007,1,2007 Q1,2007-01-01,55.48
+Price tier,Affordable (economy & social),2007,1,2007 Q1,2007-01-01,62.26
+Price tier,Mid-range & residential,2007,1,2007 Q1,2007-01-01,52.36
+Metro area,Mexico City metro,2007,1,2007 Q1,2007-01-01,46.1
+Metro area,Guadalajara metro,2007,1,2007 Q1,2007-01-01,63.19
+Metro area,Monterrey metro,2007,1,2007 Q1,2007-01-01,58.67
+Metro area,Puebla-Tlaxcala metro,2007,1,2007 Q1,2007-01-01,58.4
+Metro area,Toluca metro,2007,1,2007 Q1,2007-01-01,55.08
+Metro area,Tijuana metro,2007,1,2007 Q1,2007-01-01,62.47
+Metro area,León metro,2007,1,2007 Q1,2007-01-01,60.83
+Metro area,Querétaro metro,2007,1,2007 Q1,2007-01-01,57.68
+National,National,2007,2,2007 Q2,2007-04-01,57.57
+Condition,New homes,2007,2,2007 Q2,2007-04-01,56.87
+Condition,Used homes,2007,2,2007 Q2,2007-04-01,58.4
+Housing type,Single-family house,2007,2,2007 Q2,2007-04-01,57.93
+Housing type,Condo / apartment,2007,2,2007 Q2,2007-04-01,57.17
+Price tier,Affordable (economy & social),2007,2,2007 Q2,2007-04-01,63.65
+Price tier,Mid-range & residential,2007,2,2007 Q2,2007-04-01,54.09
+Metro area,Mexico City metro,2007,2,2007 Q2,2007-04-01,47.86
+Metro area,Guadalajara metro,2007,2,2007 Q2,2007-04-01,64.47
+Metro area,Monterrey metro,2007,2,2007 Q2,2007-04-01,60.23
+Metro area,Puebla-Tlaxcala metro,2007,2,2007 Q2,2007-04-01,59.8
+Metro area,Toluca metro,2007,2,2007 Q2,2007-04-01,56.88
+Metro area,Tijuana metro,2007,2,2007 Q2,2007-04-01,64.22
+Metro area,León metro,2007,2,2007 Q2,2007-04-01,62.14
+Metro area,Querétaro metro,2007,2,2007 Q2,2007-04-01,59.65
+National,National,2007,3,2007 Q3,2007-07-01,58.67
+Condition,New homes,2007,3,2007 Q3,2007-07-01,57.94
+Condition,Used homes,2007,3,2007 Q3,2007-07-01,59.54
+Housing type,Single-family house,2007,3,2007 Q3,2007-07-01,58.89
+Housing type,Condo / apartment,2007,3,2007 Q3,2007-07-01,58.44
+Price tier,Affordable (economy & social),2007,3,2007 Q3,2007-07-01,64.51
+Price tier,Mid-range & residential,2007,3,2007 Q3,2007-07-01,55.34
+Metro area,Mexico City metro,2007,3,2007 Q3,2007-07-01,49.2
+Metro area,Guadalajara metro,2007,3,2007 Q3,2007-07-01,65.39
+Metro area,Monterrey metro,2007,3,2007 Q3,2007-07-01,61.59
+Metro area,Puebla-Tlaxcala metro,2007,3,2007 Q3,2007-07-01,60.93
+Metro area,Toluca metro,2007,3,2007 Q3,2007-07-01,58.4
+Metro area,Tijuana metro,2007,3,2007 Q3,2007-07-01,65.33
+Metro area,León metro,2007,3,2007 Q3,2007-07-01,62.74
+Metro area,Querétaro metro,2007,3,2007 Q3,2007-07-01,60.9
+National,National,2007,4,2007 Q4,2007-10-01,58.61
+Condition,New homes,2007,4,2007 Q4,2007-10-01,57.85
+Condition,Used homes,2007,4,2007 Q4,2007-10-01,59.51
+Housing type,Single-family house,2007,4,2007 Q4,2007-10-01,58.66
+Housing type,Condo / apartment,2007,4,2007 Q4,2007-10-01,58.56
+Price tier,Affordable (economy & social),2007,4,2007 Q4,2007-10-01,64.15
+Price tier,Mid-range & residential,2007,4,2007 Q4,2007-10-01,55.45
+Metro area,Mexico City metro,2007,4,2007 Q4,2007-10-01,49.35
+Metro area,Guadalajara metro,2007,4,2007 Q4,2007-10-01,65.27
+Metro area,Monterrey metro,2007,4,2007 Q4,2007-10-01,61.66
+Metro area,Puebla-Tlaxcala metro,2007,4,2007 Q4,2007-10-01,60.72
+Metro area,Toluca metro,2007,4,2007 Q4,2007-10-01,58.52
+Metro area,Tijuana metro,2007,4,2007 Q4,2007-10-01,65.33
+Metro area,León metro,2007,4,2007 Q4,2007-10-01,61.91
+Metro area,Querétaro metro,2007,4,2007 Q4,2007-10-01,60.87
+National,National,2008,1,2008 Q1,2008-01-01,59.48
+Condition,New homes,2008,1,2008 Q1,2008-01-01,58.79
+Condition,Used homes,2008,1,2008 Q1,2008-01-01,60.28
+Housing type,Single-family house,2008,1,2008 Q1,2008-01-01,59.39
+Housing type,Condo / apartment,2008,1,2008 Q1,2008-01-01,59.58
+Price tier,Affordable (economy & social),2008,1,2008 Q1,2008-01-01,64.9
+Price tier,Mid-range & residential,2008,1,2008 Q1,2008-01-01,56.39
+Metro area,Mexico City metro,2008,1,2008 Q1,2008-01-01,50.21
+Metro area,Guadalajara metro,2008,1,2008 Q1,2008-01-01,66.78
+Metro area,Monterrey metro,2008,1,2008 Q1,2008-01-01,62.65
+Metro area,Puebla-Tlaxcala metro,2008,1,2008 Q1,2008-01-01,61.19
+Metro area,Toluca metro,2008,1,2008 Q1,2008-01-01,58.84
+Metro area,Tijuana metro,2008,1,2008 Q1,2008-01-01,66.05
+Metro area,León metro,2008,1,2008 Q1,2008-01-01,62.96
+Metro area,Querétaro metro,2008,1,2008 Q1,2008-01-01,61.93
+National,National,2008,2,2008 Q2,2008-04-01,61.17
+Condition,New homes,2008,2,2008 Q2,2008-04-01,60.63
+Condition,Used homes,2008,2,2008 Q2,2008-04-01,61.79
+Housing type,Single-family house,2008,2,2008 Q2,2008-04-01,61.01
+Housing type,Condo / apartment,2008,2,2008 Q2,2008-04-01,61.35
+Price tier,Affordable (economy & social),2008,2,2008 Q2,2008-04-01,66.52
+Price tier,Mid-range & residential,2008,2,2008 Q2,2008-04-01,58.13
+Metro area,Mexico City metro,2008,2,2008 Q2,2008-04-01,51.82
+Metro area,Guadalajara metro,2008,2,2008 Q2,2008-04-01,69.26
+Metro area,Monterrey metro,2008,2,2008 Q2,2008-04-01,64.51
+Metro area,Puebla-Tlaxcala metro,2008,2,2008 Q2,2008-04-01,62.68
+Metro area,Toluca metro,2008,2,2008 Q2,2008-04-01,60.63
+Metro area,Tijuana metro,2008,2,2008 Q2,2008-04-01,67.61
+Metro area,León metro,2008,2,2008 Q2,2008-04-01,64.44
+Metro area,Querétaro metro,2008,2,2008 Q2,2008-04-01,63.35
+National,National,2008,3,2008 Q3,2008-07-01,62.7
+Condition,New homes,2008,3,2008 Q3,2008-07-01,62.33
+Condition,Used homes,2008,3,2008 Q3,2008-07-01,63.1
+Housing type,Single-family house,2008,3,2008 Q3,2008-07-01,62.53
+Housing type,Condo / apartment,2008,3,2008 Q3,2008-07-01,62.89
+Price tier,Affordable (economy & social),2008,3,2008 Q3,2008-07-01,67.69
+Price tier,Mid-range & residential,2008,3,2008 Q3,2008-07-01,59.87
+Metro area,Mexico City metro,2008,3,2008 Q3,2008-07-01,53.2
+Metro area,Guadalajara metro,2008,3,2008 Q3,2008-07-01,71.44
+Metro area,Monterrey metro,2008,3,2008 Q3,2008-07-01,66.26
+Metro area,Puebla-Tlaxcala metro,2008,3,2008 Q3,2008-07-01,63.92
+Metro area,Toluca metro,2008,3,2008 Q3,2008-07-01,62.25
+Metro area,Tijuana metro,2008,3,2008 Q3,2008-07-01,69.03
+Metro area,León metro,2008,3,2008 Q3,2008-07-01,65.7
+Metro area,Querétaro metro,2008,3,2008 Q3,2008-07-01,64.85
+National,National,2008,4,2008 Q4,2008-10-01,63.35
+Condition,New homes,2008,4,2008 Q4,2008-10-01,63.1
+Condition,Used homes,2008,4,2008 Q4,2008-10-01,63.61
+Housing type,Single-family house,2008,4,2008 Q4,2008-10-01,63.23
+Housing type,Condo / apartment,2008,4,2008 Q4,2008-10-01,63.49
+Price tier,Affordable (economy & social),2008,4,2008 Q4,2008-10-01,68.13
+Price tier,Mid-range & residential,2008,4,2008 Q4,2008-10-01,60.65
+Metro area,Mexico City metro,2008,4,2008 Q4,2008-10-01,53.96
+Metro area,Guadalajara metro,2008,4,2008 Q4,2008-10-01,72.61
+Metro area,Monterrey metro,2008,4,2008 Q4,2008-10-01,66.86
+Metro area,Puebla-Tlaxcala metro,2008,4,2008 Q4,2008-10-01,64.54
+Metro area,Toluca metro,2008,4,2008 Q4,2008-10-01,63.26
+Metro area,Tijuana metro,2008,4,2008 Q4,2008-10-01,69.33
+Metro area,León metro,2008,4,2008 Q4,2008-10-01,66.07
+Metro area,Querétaro metro,2008,4,2008 Q4,2008-10-01,65.29
+National,National,2009,1,2009 Q1,2009-01-01,64.22
+Condition,New homes,2009,1,2009 Q1,2009-01-01,64.11
+Condition,Used homes,2009,1,2009 Q1,2009-01-01,64.3
+Housing type,Single-family house,2009,1,2009 Q1,2009-01-01,64.15
+Housing type,Condo / apartment,2009,1,2009 Q1,2009-01-01,64.31
+Price tier,Affordable (economy & social),2009,1,2009 Q1,2009-01-01,69.08
+Price tier,Mid-range & residential,2009,1,2009 Q1,2009-01-01,61.48
+Metro area,Mexico City metro,2009,1,2009 Q1,2009-01-01,54.52
+Metro area,Guadalajara metro,2009,1,2009 Q1,2009-01-01,73.38
+Metro area,Monterrey metro,2009,1,2009 Q1,2009-01-01,67.79
+Metro area,Puebla-Tlaxcala metro,2009,1,2009 Q1,2009-01-01,65.59
+Metro area,Toluca metro,2009,1,2009 Q1,2009-01-01,63.96
+Metro area,Tijuana metro,2009,1,2009 Q1,2009-01-01,70.35
+Metro area,León metro,2009,1,2009 Q1,2009-01-01,67.12
+Metro area,Querétaro metro,2009,1,2009 Q1,2009-01-01,66.24
+National,National,2009,2,2009 Q2,2009-04-01,65.03
+Condition,New homes,2009,2,2009 Q2,2009-04-01,64.98
+Condition,Used homes,2009,2,2009 Q2,2009-04-01,65.03
+Housing type,Single-family house,2009,2,2009 Q2,2009-04-01,65.03
+Housing type,Condo / apartment,2009,2,2009 Q2,2009-04-01,65.04
+Price tier,Affordable (economy & social),2009,2,2009 Q2,2009-04-01,70.0
+Price tier,Mid-range & residential,2009,2,2009 Q2,2009-04-01,62.22
+Metro area,Mexico City metro,2009,2,2009 Q2,2009-04-01,55.14
+Metro area,Guadalajara metro,2009,2,2009 Q2,2009-04-01,74.14
+Metro area,Monterrey metro,2009,2,2009 Q2,2009-04-01,68.66
+Metro area,Puebla-Tlaxcala metro,2009,2,2009 Q2,2009-04-01,66.69
+Metro area,Toluca metro,2009,2,2009 Q2,2009-04-01,64.43
+Metro area,Tijuana metro,2009,2,2009 Q2,2009-04-01,71.28
+Metro area,León metro,2009,2,2009 Q2,2009-04-01,67.94
+Metro area,Querétaro metro,2009,2,2009 Q2,2009-04-01,67.05
+National,National,2009,3,2009 Q3,2009-07-01,65.2
+Condition,New homes,2009,3,2009 Q3,2009-07-01,65.16
+Condition,Used homes,2009,3,2009 Q3,2009-07-01,65.17
+Housing type,Single-family house,2009,3,2009 Q3,2009-07-01,65.26
+Housing type,Condo / apartment,2009,3,2009 Q3,2009-07-01,65.13
+Price tier,Affordable (economy & social),2009,3,2009 Q3,2009-07-01,70.4
+Price tier,Mid-range & residential,2009,3,2009 Q3,2009-07-01,62.25
+Metro area,Mexico City metro,2009,3,2009 Q3,2009-07-01,55.27
+Metro area,Guadalajara metro,2009,3,2009 Q3,2009-07-01,73.91
+Metro area,Monterrey metro,2009,3,2009 Q3,2009-07-01,68.88
+Metro area,Puebla-Tlaxcala metro,2009,3,2009 Q3,2009-07-01,66.76
+Metro area,Toluca metro,2009,3,2009 Q3,2009-07-01,64.24
+Metro area,Tijuana metro,2009,3,2009 Q3,2009-07-01,71.01
+Metro area,León metro,2009,3,2009 Q3,2009-07-01,68.17
+Metro area,Querétaro metro,2009,3,2009 Q3,2009-07-01,67.11
+National,National,2009,4,2009 Q4,2009-10-01,65.15
+Condition,New homes,2009,4,2009 Q4,2009-10-01,64.98
+Condition,Used homes,2009,4,2009 Q4,2009-10-01,65.29
+Housing type,Single-family house,2009,4,2009 Q4,2009-10-01,65.13
+Housing type,Condo / apartment,2009,4,2009 Q4,2009-10-01,65.17
+Price tier,Affordable (economy & social),2009,4,2009 Q4,2009-10-01,70.49
+Price tier,Mid-range & residential,2009,4,2009 Q4,2009-10-01,62.13
+Metro area,Mexico City metro,2009,4,2009 Q4,2009-10-01,55.41
+Metro area,Guadalajara metro,2009,4,2009 Q4,2009-10-01,73.45
+Metro area,Monterrey metro,2009,4,2009 Q4,2009-10-01,68.83
+Metro area,Puebla-Tlaxcala metro,2009,4,2009 Q4,2009-10-01,66.13
+Metro area,Toluca metro,2009,4,2009 Q4,2009-10-01,64.09
+Metro area,Tijuana metro,2009,4,2009 Q4,2009-10-01,70.2
+Metro area,León metro,2009,4,2009 Q4,2009-10-01,68.13
+Metro area,Querétaro metro,2009,4,2009 Q4,2009-10-01,67.11
+National,National,2010,1,2010 Q1,2010-01-01,65.65
+Condition,New homes,2010,1,2010 Q1,2010-01-01,65.36
+Condition,Used homes,2010,1,2010 Q1,2010-01-01,65.95
+Housing type,Single-family house,2010,1,2010 Q1,2010-01-01,65.51
+Housing type,Condo / apartment,2010,1,2010 Q1,2010-01-01,65.81
+Price tier,Affordable (economy & social),2010,1,2010 Q1,2010-01-01,70.87
+Price tier,Mid-range & residential,2010,1,2010 Q1,2010-01-01,62.7
+Metro area,Mexico City metro,2010,1,2010 Q1,2010-01-01,56.44
+Metro area,Guadalajara metro,2010,1,2010 Q1,2010-01-01,73.81
+Metro area,Monterrey metro,2010,1,2010 Q1,2010-01-01,69.13
+Metro area,Puebla-Tlaxcala metro,2010,1,2010 Q1,2010-01-01,66.23
+Metro area,Toluca metro,2010,1,2010 Q1,2010-01-01,65.83
+Metro area,Tijuana metro,2010,1,2010 Q1,2010-01-01,70.13
+Metro area,León metro,2010,1,2010 Q1,2010-01-01,68.57
+Metro area,Querétaro metro,2010,1,2010 Q1,2010-01-01,67.8
+National,National,2010,2,2010 Q2,2010-04-01,66.35
+Condition,New homes,2010,2,2010 Q2,2010-04-01,65.95
+Condition,Used homes,2010,2,2010 Q2,2010-04-01,66.8
+Housing type,Single-family house,2010,2,2010 Q2,2010-04-01,66.17
+Housing type,Condo / apartment,2010,2,2010 Q2,2010-04-01,66.55
+Price tier,Affordable (economy & social),2010,2,2010 Q2,2010-04-01,71.46
+Price tier,Mid-range & residential,2010,2,2010 Q2,2010-04-01,63.47
+Metro area,Mexico City metro,2010,2,2010 Q2,2010-04-01,57.58
+Metro area,Guadalajara metro,2010,2,2010 Q2,2010-04-01,73.89
+Metro area,Monterrey metro,2010,2,2010 Q2,2010-04-01,69.5
+Metro area,Puebla-Tlaxcala metro,2010,2,2010 Q2,2010-04-01,66.43
+Metro area,Toluca metro,2010,2,2010 Q2,2010-04-01,67.42
+Metro area,Tijuana metro,2010,2,2010 Q2,2010-04-01,70.26
+Metro area,León metro,2010,2,2010 Q2,2010-04-01,69.22
+Metro area,Querétaro metro,2010,2,2010 Q2,2010-04-01,68.49
+National,National,2010,3,2010 Q3,2010-07-01,67.19
+Condition,New homes,2010,3,2010 Q3,2010-07-01,66.67
+Condition,Used homes,2010,3,2010 Q3,2010-07-01,67.79
+Housing type,Single-family house,2010,3,2010 Q3,2010-07-01,67.11
+Housing type,Condo / apartment,2010,3,2010 Q3,2010-07-01,67.28
+Price tier,Affordable (economy & social),2010,3,2010 Q3,2010-07-01,72.29
+Price tier,Mid-range & residential,2010,3,2010 Q3,2010-07-01,64.31
+Metro area,Mexico City metro,2010,3,2010 Q3,2010-07-01,58.61
+Metro area,Guadalajara metro,2010,3,2010 Q3,2010-07-01,74.41
+Metro area,Monterrey metro,2010,3,2010 Q3,2010-07-01,69.88
+Metro area,Puebla-Tlaxcala metro,2010,3,2010 Q3,2010-07-01,67.06
+Metro area,Toluca metro,2010,3,2010 Q3,2010-07-01,68.5
+Metro area,Tijuana metro,2010,3,2010 Q3,2010-07-01,70.93
+Metro area,León metro,2010,3,2010 Q3,2010-07-01,70.04
+Metro area,Querétaro metro,2010,3,2010 Q3,2010-07-01,69.01
+National,National,2010,4,2010 Q4,2010-10-01,68.02
+Condition,New homes,2010,4,2010 Q4,2010-10-01,67.64
+Condition,Used homes,2010,4,2010 Q4,2010-10-01,68.45
+Housing type,Single-family house,2010,4,2010 Q4,2010-10-01,68.17
+Housing type,Condo / apartment,2010,4,2010 Q4,2010-10-01,67.86
+Price tier,Affordable (economy & social),2010,4,2010 Q4,2010-10-01,73.11
+Price tier,Mid-range & residential,2010,4,2010 Q4,2010-10-01,65.15
+Metro area,Mexico City metro,2010,4,2010 Q4,2010-10-01,59.41
+Metro area,Guadalajara metro,2010,4,2010 Q4,2010-10-01,74.74
+Metro area,Monterrey metro,2010,4,2010 Q4,2010-10-01,70.44
+Metro area,Puebla-Tlaxcala metro,2010,4,2010 Q4,2010-10-01,68.11
+Metro area,Toluca metro,2010,4,2010 Q4,2010-10-01,69.36
+Metro area,Tijuana metro,2010,4,2010 Q4,2010-10-01,71.97
+Metro area,León metro,2010,4,2010 Q4,2010-10-01,70.73
+Metro area,Querétaro metro,2010,4,2010 Q4,2010-10-01,69.58
+National,National,2011,1,2011 Q1,2011-01-01,69.34
+Condition,New homes,2011,1,2011 Q1,2011-01-01,69.15
+Condition,Used homes,2011,1,2011 Q1,2011-01-01,69.51
+Housing type,Single-family house,2011,1,2011 Q1,2011-01-01,69.68
+Housing type,Condo / apartment,2011,1,2011 Q1,2011-01-01,68.96
+Price tier,Affordable (economy & social),2011,1,2011 Q1,2011-01-01,74.46
+Price tier,Mid-range & residential,2011,1,2011 Q1,2011-01-01,66.44
+Metro area,Mexico City metro,2011,1,2011 Q1,2011-01-01,60.55
+Metro area,Guadalajara metro,2011,1,2011 Q1,2011-01-01,75.42
+Metro area,Monterrey metro,2011,1,2011 Q1,2011-01-01,71.44
+Metro area,Puebla-Tlaxcala metro,2011,1,2011 Q1,2011-01-01,69.55
+Metro area,Toluca metro,2011,1,2011 Q1,2011-01-01,70.49
+Metro area,Tijuana metro,2011,1,2011 Q1,2011-01-01,73.5
+Metro area,León metro,2011,1,2011 Q1,2011-01-01,71.66
+Metro area,Querétaro metro,2011,1,2011 Q1,2011-01-01,70.6
+National,National,2011,2,2011 Q2,2011-04-01,70.42
+Condition,New homes,2011,2,2011 Q2,2011-04-01,70.59
+Condition,Used homes,2011,2,2011 Q2,2011-04-01,70.16
+Housing type,Single-family house,2011,2,2011 Q2,2011-04-01,70.91
+Housing type,Condo / apartment,2011,2,2011 Q2,2011-04-01,69.88
+Price tier,Affordable (economy & social),2011,2,2011 Q2,2011-04-01,75.58
+Price tier,Mid-range & residential,2011,2,2011 Q2,2011-04-01,67.5
+Metro area,Mexico City metro,2011,2,2011 Q2,2011-04-01,61.68
+Metro area,Guadalajara metro,2011,2,2011 Q2,2011-04-01,76.16
+Metro area,Monterrey metro,2011,2,2011 Q2,2011-04-01,72.38
+Metro area,Puebla-Tlaxcala metro,2011,2,2011 Q2,2011-04-01,70.71
+Metro area,Toluca metro,2011,2,2011 Q2,2011-04-01,71.47
+Metro area,Tijuana metro,2011,2,2011 Q2,2011-04-01,74.57
+Metro area,León metro,2011,2,2011 Q2,2011-04-01,72.44
+Metro area,Querétaro metro,2011,2,2011 Q2,2011-04-01,71.31
+National,National,2011,3,2011 Q3,2011-07-01,71.19
+Condition,New homes,2011,3,2011 Q3,2011-07-01,71.62
+Condition,Used homes,2011,3,2011 Q3,2011-07-01,70.6
+Housing type,Single-family house,2011,3,2011 Q3,2011-07-01,71.69
+Housing type,Condo / apartment,2011,3,2011 Q3,2011-07-01,70.62
+Price tier,Affordable (economy & social),2011,3,2011 Q3,2011-07-01,76.42
+Price tier,Mid-range & residential,2011,3,2011 Q3,2011-07-01,68.23
+Metro area,Mexico City metro,2011,3,2011 Q3,2011-07-01,62.8
+Metro area,Guadalajara metro,2011,3,2011 Q3,2011-07-01,76.46
+Metro area,Monterrey metro,2011,3,2011 Q3,2011-07-01,73.08
+Metro area,Puebla-Tlaxcala metro,2011,3,2011 Q3,2011-07-01,71.44
+Metro area,Toluca metro,2011,3,2011 Q3,2011-07-01,72.26
+Metro area,Tijuana metro,2011,3,2011 Q3,2011-07-01,75.22
+Metro area,León metro,2011,3,2011 Q3,2011-07-01,72.94
+Metro area,Querétaro metro,2011,3,2011 Q3,2011-07-01,71.76
+National,National,2011,4,2011 Q4,2011-10-01,71.76
+Condition,New homes,2011,4,2011 Q4,2011-10-01,72.33
+Condition,Used homes,2011,4,2011 Q4,2011-10-01,71.02
+Housing type,Single-family house,2011,4,2011 Q4,2011-10-01,72.27
+Housing type,Condo / apartment,2011,4,2011 Q4,2011-10-01,71.18
+Price tier,Affordable (economy & social),2011,4,2011 Q4,2011-10-01,77.08
+Price tier,Mid-range & residential,2011,4,2011 Q4,2011-10-01,68.75
+Metro area,Mexico City metro,2011,4,2011 Q4,2011-10-01,63.72
+Metro area,Guadalajara metro,2011,4,2011 Q4,2011-10-01,76.49
+Metro area,Monterrey metro,2011,4,2011 Q4,2011-10-01,73.6
+Metro area,Puebla-Tlaxcala metro,2011,4,2011 Q4,2011-10-01,71.94
+Metro area,Toluca metro,2011,4,2011 Q4,2011-10-01,72.75
+Metro area,Tijuana metro,2011,4,2011 Q4,2011-10-01,75.57
+Metro area,León metro,2011,4,2011 Q4,2011-10-01,73.44
+Metro area,Querétaro metro,2011,4,2011 Q4,2011-10-01,71.98
+National,National,2012,1,2012 Q1,2012-01-01,72.15
+Condition,New homes,2012,1,2012 Q1,2012-01-01,72.65
+Condition,Used homes,2012,1,2012 Q1,2012-01-01,71.51
+Housing type,Single-family house,2012,1,2012 Q1,2012-01-01,72.71
+Housing type,Condo / apartment,2012,1,2012 Q1,2012-01-01,71.53
+Price tier,Affordable (economy & social),2012,1,2012 Q1,2012-01-01,77.58
+Price tier,Mid-range & residential,2012,1,2012 Q1,2012-01-01,69.08
+Metro area,Mexico City metro,2012,1,2012 Q1,2012-01-01,64.59
+Metro area,Guadalajara metro,2012,1,2012 Q1,2012-01-01,76.34
+Metro area,Monterrey metro,2012,1,2012 Q1,2012-01-01,73.91
+Metro area,Puebla-Tlaxcala metro,2012,1,2012 Q1,2012-01-01,72.11
+Metro area,Toluca metro,2012,1,2012 Q1,2012-01-01,73.13
+Metro area,Tijuana metro,2012,1,2012 Q1,2012-01-01,75.78
+Metro area,León metro,2012,1,2012 Q1,2012-01-01,73.82
+Metro area,Querétaro metro,2012,1,2012 Q1,2012-01-01,72.07
+National,National,2012,2,2012 Q2,2012-04-01,72.58
+Condition,New homes,2012,2,2012 Q2,2012-04-01,72.89
+Condition,Used homes,2012,2,2012 Q2,2012-04-01,72.17
+Housing type,Single-family house,2012,2,2012 Q2,2012-04-01,73.23
+Housing type,Condo / apartment,2012,2,2012 Q2,2012-04-01,71.85
+Price tier,Affordable (economy & social),2012,2,2012 Q2,2012-04-01,78.02
+Price tier,Mid-range & residential,2012,2,2012 Q2,2012-04-01,69.5
+Metro area,Mexico City metro,2012,2,2012 Q2,2012-04-01,65.28
+Metro area,Guadalajara metro,2012,2,2012 Q2,2012-04-01,76.47
+Metro area,Monterrey metro,2012,2,2012 Q2,2012-04-01,74.11
+Metro area,Puebla-Tlaxcala metro,2012,2,2012 Q2,2012-04-01,72.32
+Metro area,Toluca metro,2012,2,2012 Q2,2012-04-01,73.44
+Metro area,Tijuana metro,2012,2,2012 Q2,2012-04-01,76.01
+Metro area,León metro,2012,2,2012 Q2,2012-04-01,74.22
+Metro area,Querétaro metro,2012,2,2012 Q2,2012-04-01,72.17
+National,National,2012,3,2012 Q3,2012-07-01,73.23
+Condition,New homes,2012,3,2012 Q3,2012-07-01,73.39
+Condition,Used homes,2012,3,2012 Q3,2012-07-01,73.0
+Housing type,Single-family house,2012,3,2012 Q3,2012-07-01,73.98
+Housing type,Condo / apartment,2012,3,2012 Q3,2012-07-01,72.39
+Price tier,Affordable (economy & social),2012,3,2012 Q3,2012-07-01,78.35
+Price tier,Mid-range & residential,2012,3,2012 Q3,2012-07-01,70.33
+Metro area,Mexico City metro,2012,3,2012 Q3,2012-07-01,66.13
+Metro area,Guadalajara metro,2012,3,2012 Q3,2012-07-01,76.98
+Metro area,Monterrey metro,2012,3,2012 Q3,2012-07-01,74.67
+Metro area,Puebla-Tlaxcala metro,2012,3,2012 Q3,2012-07-01,72.85
+Metro area,Toluca metro,2012,3,2012 Q3,2012-07-01,73.93
+Metro area,Tijuana metro,2012,3,2012 Q3,2012-07-01,76.49
+Metro area,León metro,2012,3,2012 Q3,2012-07-01,75.06
+Metro area,Querétaro metro,2012,3,2012 Q3,2012-07-01,72.59
+National,National,2012,4,2012 Q4,2012-10-01,73.75
+Condition,New homes,2012,4,2012 Q4,2012-10-01,73.75
+Condition,Used homes,2012,4,2012 Q4,2012-10-01,73.72
+Housing type,Single-family house,2012,4,2012 Q4,2012-10-01,74.52
+Housing type,Condo / apartment,2012,4,2012 Q4,2012-10-01,72.89
+Price tier,Affordable (economy & social),2012,4,2012 Q4,2012-10-01,78.46
+Price tier,Mid-range & residential,2012,4,2012 Q4,2012-10-01,71.09
+Metro area,Mexico City metro,2012,4,2012 Q4,2012-10-01,66.75
+Metro area,Guadalajara metro,2012,4,2012 Q4,2012-10-01,77.51
+Metro area,Monterrey metro,2012,4,2012 Q4,2012-10-01,75.12
+Metro area,Puebla-Tlaxcala metro,2012,4,2012 Q4,2012-10-01,73.6
+Metro area,Toluca metro,2012,4,2012 Q4,2012-10-01,74.5
+Metro area,Tijuana metro,2012,4,2012 Q4,2012-10-01,77.24
+Metro area,León metro,2012,4,2012 Q4,2012-10-01,75.6
+Metro area,Querétaro metro,2012,4,2012 Q4,2012-10-01,73.04
+National,National,2013,1,2013 Q1,2013-01-01,74.88
+Condition,New homes,2013,1,2013 Q1,2013-01-01,74.76
+Condition,Used homes,2013,1,2013 Q1,2013-01-01,74.99
+Housing type,Single-family house,2013,1,2013 Q1,2013-01-01,75.66
+Housing type,Condo / apartment,2013,1,2013 Q1,2013-01-01,74.01
+Price tier,Affordable (economy & social),2013,1,2013 Q1,2013-01-01,79.28
+Price tier,Mid-range & residential,2013,1,2013 Q1,2013-01-01,72.39
+Metro area,Mexico City metro,2013,1,2013 Q1,2013-01-01,67.85
+Metro area,Guadalajara metro,2013,1,2013 Q1,2013-01-01,78.62
+Metro area,Monterrey metro,2013,1,2013 Q1,2013-01-01,76.27
+Metro area,Puebla-Tlaxcala metro,2013,1,2013 Q1,2013-01-01,74.91
+Metro area,Toluca metro,2013,1,2013 Q1,2013-01-01,75.57
+Metro area,Tijuana metro,2013,1,2013 Q1,2013-01-01,78.31
+Metro area,León metro,2013,1,2013 Q1,2013-01-01,76.79
+Metro area,Querétaro metro,2013,1,2013 Q1,2013-01-01,74.13
+National,National,2013,2,2013 Q2,2013-04-01,76.28
+Condition,New homes,2013,2,2013 Q2,2013-04-01,76.02
+Condition,Used homes,2013,2,2013 Q2,2013-04-01,76.57
+Housing type,Single-family house,2013,2,2013 Q2,2013-04-01,77.03
+Housing type,Condo / apartment,2013,2,2013 Q2,2013-04-01,75.45
+Price tier,Affordable (economy & social),2013,2,2013 Q2,2013-04-01,80.66
+Price tier,Mid-range & residential,2013,2,2013 Q2,2013-04-01,73.81
+Metro area,Mexico City metro,2013,2,2013 Q2,2013-04-01,69.3
+Metro area,Guadalajara metro,2013,2,2013 Q2,2013-04-01,80.19
+Metro area,Monterrey metro,2013,2,2013 Q2,2013-04-01,77.58
+Metro area,Puebla-Tlaxcala metro,2013,2,2013 Q2,2013-04-01,76.48
+Metro area,Toluca metro,2013,2,2013 Q2,2013-04-01,76.81
+Metro area,Tijuana metro,2013,2,2013 Q2,2013-04-01,79.71
+Metro area,León metro,2013,2,2013 Q2,2013-04-01,78.04
+Metro area,Querétaro metro,2013,2,2013 Q2,2013-04-01,75.42
+National,National,2013,3,2013 Q3,2013-07-01,77.41
+Condition,New homes,2013,3,2013 Q3,2013-07-01,76.95
+Condition,Used homes,2013,3,2013 Q3,2013-07-01,77.94
+Housing type,Single-family house,2013,3,2013 Q3,2013-07-01,78.09
+Housing type,Condo / apartment,2013,3,2013 Q3,2013-07-01,76.64
+Price tier,Affordable (economy & social),2013,3,2013 Q3,2013-07-01,81.71
+Price tier,Mid-range & residential,2013,3,2013 Q3,2013-07-01,74.97
+Metro area,Mexico City metro,2013,3,2013 Q3,2013-07-01,70.61
+Metro area,Guadalajara metro,2013,3,2013 Q3,2013-07-01,81.13
+Metro area,Monterrey metro,2013,3,2013 Q3,2013-07-01,78.34
+Metro area,Puebla-Tlaxcala metro,2013,3,2013 Q3,2013-07-01,77.74
+Metro area,Toluca metro,2013,3,2013 Q3,2013-07-01,78.31
+Metro area,Tijuana metro,2013,3,2013 Q3,2013-07-01,80.93
+Metro area,León metro,2013,3,2013 Q3,2013-07-01,78.83
+Metro area,Querétaro metro,2013,3,2013 Q3,2013-07-01,76.98
+National,National,2013,4,2013 Q4,2013-10-01,78.08
+Condition,New homes,2013,4,2013 Q4,2013-10-01,77.31
+Condition,Used homes,2013,4,2013 Q4,2013-10-01,78.98
+Housing type,Single-family house,2013,4,2013 Q4,2013-10-01,78.75
+Housing type,Condo / apartment,2013,4,2013 Q4,2013-10-01,77.33
+Price tier,Affordable (economy & social),2013,4,2013 Q4,2013-10-01,82.45
+Price tier,Mid-range & residential,2013,4,2013 Q4,2013-10-01,75.61
+Metro area,Mexico City metro,2013,4,2013 Q4,2013-10-01,71.6
+Metro area,Guadalajara metro,2013,4,2013 Q4,2013-10-01,81.57
+Metro area,Monterrey metro,2013,4,2013 Q4,2013-10-01,78.61
+Metro area,Puebla-Tlaxcala metro,2013,4,2013 Q4,2013-10-01,78.29
+Metro area,Toluca metro,2013,4,2013 Q4,2013-10-01,79.27
+Metro area,Tijuana metro,2013,4,2013 Q4,2013-10-01,81.28
+Metro area,León metro,2013,4,2013 Q4,2013-10-01,79.32
+Metro area,Querétaro metro,2013,4,2013 Q4,2013-10-01,78.09
+National,National,2014,1,2014 Q1,2014-01-01,79.14
+Condition,New homes,2014,1,2014 Q1,2014-01-01,78.11
+Condition,Used homes,2014,1,2014 Q1,2014-01-01,80.36
+Housing type,Single-family house,2014,1,2014 Q1,2014-01-01,79.82
+Housing type,Condo / apartment,2014,1,2014 Q1,2014-01-01,78.37
+Price tier,Affordable (economy & social),2014,1,2014 Q1,2014-01-01,83.63
+Price tier,Mid-range & residential,2014,1,2014 Q1,2014-01-01,76.6
+Metro area,Mexico City metro,2014,1,2014 Q1,2014-01-01,72.96
+Metro area,Guadalajara metro,2014,1,2014 Q1,2014-01-01,82.61
+Metro area,Monterrey metro,2014,1,2014 Q1,2014-01-01,79.4
+Metro area,Puebla-Tlaxcala metro,2014,1,2014 Q1,2014-01-01,79.18
+Metro area,Toluca metro,2014,1,2014 Q1,2014-01-01,80.49
+Metro area,Tijuana metro,2014,1,2014 Q1,2014-01-01,82.05
+Metro area,León metro,2014,1,2014 Q1,2014-01-01,80.01
+Metro area,Querétaro metro,2014,1,2014 Q1,2014-01-01,79.46
+National,National,2014,2,2014 Q2,2014-04-01,79.48
+Condition,New homes,2014,2,2014 Q2,2014-04-01,78.25
+Condition,Used homes,2014,2,2014 Q2,2014-04-01,80.96
+Housing type,Single-family house,2014,2,2014 Q2,2014-04-01,80.3
+Housing type,Condo / apartment,2014,2,2014 Q2,2014-04-01,78.56
+Price tier,Affordable (economy & social),2014,2,2014 Q2,2014-04-01,83.58
+Price tier,Mid-range & residential,2014,2,2014 Q2,2014-04-01,77.16
+Metro area,Mexico City metro,2014,2,2014 Q2,2014-04-01,73.8
+Metro area,Guadalajara metro,2014,2,2014 Q2,2014-04-01,82.16
+Metro area,Monterrey metro,2014,2,2014 Q2,2014-04-01,79.44
+Metro area,Puebla-Tlaxcala metro,2014,2,2014 Q2,2014-04-01,79.38
+Metro area,Toluca metro,2014,2,2014 Q2,2014-04-01,81.08
+Metro area,Tijuana metro,2014,2,2014 Q2,2014-04-01,82.25
+Metro area,León metro,2014,2,2014 Q2,2014-04-01,80.24
+Metro area,Querétaro metro,2014,2,2014 Q2,2014-04-01,80.36
+National,National,2014,3,2014 Q3,2014-07-01,80.0
+Condition,New homes,2014,3,2014 Q3,2014-07-01,78.54
+Condition,Used homes,2014,3,2014 Q3,2014-07-01,81.75
+Housing type,Single-family house,2014,3,2014 Q3,2014-07-01,81.04
+Housing type,Condo / apartment,2014,3,2014 Q3,2014-07-01,78.82
+Price tier,Affordable (economy & social),2014,3,2014 Q3,2014-07-01,83.88
+Price tier,Mid-range & residential,2014,3,2014 Q3,2014-07-01,77.8
+Metro area,Mexico City metro,2014,3,2014 Q3,2014-07-01,74.66
+Metro area,Guadalajara metro,2014,3,2014 Q3,2014-07-01,82.07
+Metro area,Monterrey metro,2014,3,2014 Q3,2014-07-01,79.83
+Metro area,Puebla-Tlaxcala metro,2014,3,2014 Q3,2014-07-01,79.82
+Metro area,Toluca metro,2014,3,2014 Q3,2014-07-01,81.54
+Metro area,Tijuana metro,2014,3,2014 Q3,2014-07-01,82.51
+Metro area,León metro,2014,3,2014 Q3,2014-07-01,80.79
+Metro area,Querétaro metro,2014,3,2014 Q3,2014-07-01,81.04
+National,National,2014,4,2014 Q4,2014-10-01,81.08
+Condition,New homes,2014,4,2014 Q4,2014-10-01,79.51
+Condition,Used homes,2014,4,2014 Q4,2014-10-01,82.96
+Housing type,Single-family house,2014,4,2014 Q4,2014-10-01,82.22
+Housing type,Condo / apartment,2014,4,2014 Q4,2014-10-01,79.79
+Price tier,Affordable (economy & social),2014,4,2014 Q4,2014-10-01,84.82
+Price tier,Mid-range & residential,2014,4,2014 Q4,2014-10-01,78.96
+Metro area,Mexico City metro,2014,4,2014 Q4,2014-10-01,76.17
+Metro area,Guadalajara metro,2014,4,2014 Q4,2014-10-01,82.76
+Metro area,Monterrey metro,2014,4,2014 Q4,2014-10-01,80.82
+Metro area,Puebla-Tlaxcala metro,2014,4,2014 Q4,2014-10-01,80.63
+Metro area,Toluca metro,2014,4,2014 Q4,2014-10-01,82.33
+Metro area,Tijuana metro,2014,4,2014 Q4,2014-10-01,83.24
+Metro area,León metro,2014,4,2014 Q4,2014-10-01,81.84
+Metro area,Querétaro metro,2014,4,2014 Q4,2014-10-01,81.98
+National,National,2015,1,2015 Q1,2015-01-01,82.57
+Condition,New homes,2015,1,2015 Q1,2015-01-01,80.96
+Condition,Used homes,2015,1,2015 Q1,2015-01-01,84.5
+Housing type,Single-family house,2015,1,2015 Q1,2015-01-01,83.8
+Housing type,Condo / apartment,2015,1,2015 Q1,2015-01-01,81.18
+Price tier,Affordable (economy & social),2015,1,2015 Q1,2015-01-01,86.11
+Price tier,Mid-range & residential,2015,1,2015 Q1,2015-01-01,80.56
+Metro area,Mexico City metro,2015,1,2015 Q1,2015-01-01,77.85
+Metro area,Guadalajara metro,2015,1,2015 Q1,2015-01-01,83.94
+Metro area,Monterrey metro,2015,1,2015 Q1,2015-01-01,82.28
+Metro area,Puebla-Tlaxcala metro,2015,1,2015 Q1,2015-01-01,82.13
+Metro area,Toluca metro,2015,1,2015 Q1,2015-01-01,83.62
+Metro area,Tijuana metro,2015,1,2015 Q1,2015-01-01,84.51
+Metro area,León metro,2015,1,2015 Q1,2015-01-01,83.5
+Metro area,Querétaro metro,2015,1,2015 Q1,2015-01-01,83.4
+National,National,2015,2,2015 Q2,2015-04-01,85.57
+Condition,New homes,2015,2,2015 Q2,2015-04-01,84.14
+Condition,Used homes,2015,2,2015 Q2,2015-04-01,87.27
+Housing type,Single-family house,2015,2,2015 Q2,2015-04-01,86.71
+Housing type,Condo / apartment,2015,2,2015 Q2,2015-04-01,84.28
+Price tier,Affordable (economy & social),2015,2,2015 Q2,2015-04-01,88.96
+Price tier,Mid-range & residential,2015,2,2015 Q2,2015-04-01,83.65
+Metro area,Mexico City metro,2015,2,2015 Q2,2015-04-01,81.21
+Metro area,Guadalajara metro,2015,2,2015 Q2,2015-04-01,86.34
+Metro area,Monterrey metro,2015,2,2015 Q2,2015-04-01,85.22
+Metro area,Puebla-Tlaxcala metro,2015,2,2015 Q2,2015-04-01,85.08
+Metro area,Toluca metro,2015,2,2015 Q2,2015-04-01,86.49
+Metro area,Tijuana metro,2015,2,2015 Q2,2015-04-01,87.09
+Metro area,León metro,2015,2,2015 Q2,2015-04-01,86.45
+Metro area,Querétaro metro,2015,2,2015 Q2,2015-04-01,86.42
+National,National,2015,3,2015 Q3,2015-07-01,88.25
+Condition,New homes,2015,3,2015 Q3,2015-07-01,87.18
+Condition,Used homes,2015,3,2015 Q3,2015-07-01,89.51
+Housing type,Single-family house,2015,3,2015 Q3,2015-07-01,89.16
+Housing type,Condo / apartment,2015,3,2015 Q3,2015-07-01,87.22
+Price tier,Affordable (economy & social),2015,3,2015 Q3,2015-07-01,91.44
+Price tier,Mid-range & residential,2015,3,2015 Q3,2015-07-01,86.44
+Metro area,Mexico City metro,2015,3,2015 Q3,2015-07-01,84.4
+Metro area,Guadalajara metro,2015,3,2015 Q3,2015-07-01,88.79
+Metro area,Monterrey metro,2015,3,2015 Q3,2015-07-01,87.83
+Metro area,Puebla-Tlaxcala metro,2015,3,2015 Q3,2015-07-01,87.99
+Metro area,Toluca metro,2015,3,2015 Q3,2015-07-01,89.1
+Metro area,Tijuana metro,2015,3,2015 Q3,2015-07-01,89.51
+Metro area,León metro,2015,3,2015 Q3,2015-07-01,89.03
+Metro area,Querétaro metro,2015,3,2015 Q3,2015-07-01,89.07
+National,National,2015,4,2015 Q4,2015-10-01,89.37
+Condition,New homes,2015,4,2015 Q4,2015-10-01,88.78
+Condition,Used homes,2015,4,2015 Q4,2015-10-01,90.06
+Housing type,Single-family house,2015,4,2015 Q4,2015-10-01,90.05
+Housing type,Condo / apartment,2015,4,2015 Q4,2015-10-01,88.61
+Price tier,Affordable (economy & social),2015,4,2015 Q4,2015-10-01,91.98
+Price tier,Mid-range & residential,2015,4,2015 Q4,2015-10-01,87.89
+Metro area,Mexico City metro,2015,4,2015 Q4,2015-10-01,86.33
+Metro area,Guadalajara metro,2015,4,2015 Q4,2015-10-01,89.86
+Metro area,Monterrey metro,2015,4,2015 Q4,2015-10-01,88.76
+Metro area,Puebla-Tlaxcala metro,2015,4,2015 Q4,2015-10-01,89.28
+Metro area,Toluca metro,2015,4,2015 Q4,2015-10-01,90.1
+Metro area,Tijuana metro,2015,4,2015 Q4,2015-10-01,90.34
+Metro area,León metro,2015,4,2015 Q4,2015-10-01,89.95
+Metro area,Querétaro metro,2015,4,2015 Q4,2015-10-01,90.35
+National,National,2016,1,2016 Q1,2016-01-01,90.47
+Condition,New homes,2016,1,2016 Q1,2016-01-01,90.28
+Condition,Used homes,2016,1,2016 Q1,2016-01-01,90.68
+Housing type,Single-family house,2016,1,2016 Q1,2016-01-01,90.98
+Housing type,Condo / apartment,2016,1,2016 Q1,2016-01-01,89.91
+Price tier,Affordable (economy & social),2016,1,2016 Q1,2016-01-01,92.77
+Price tier,Mid-range & residential,2016,1,2016 Q1,2016-01-01,89.18
+Metro area,Mexico City metro,2016,1,2016 Q1,2016-01-01,87.99
+Metro area,Guadalajara metro,2016,1,2016 Q1,2016-01-01,90.45
+Metro area,Monterrey metro,2016,1,2016 Q1,2016-01-01,89.72
+Metro area,Puebla-Tlaxcala metro,2016,1,2016 Q1,2016-01-01,90.46
+Metro area,Toluca metro,2016,1,2016 Q1,2016-01-01,91.01
+Metro area,Tijuana metro,2016,1,2016 Q1,2016-01-01,91.27
+Metro area,León metro,2016,1,2016 Q1,2016-01-01,90.89
+Metro area,Querétaro metro,2016,1,2016 Q1,2016-01-01,91.45
+National,National,2016,2,2016 Q2,2016-04-01,92.23
+Condition,New homes,2016,2,2016 Q2,2016-04-01,92.1
+Condition,Used homes,2016,2,2016 Q2,2016-04-01,92.37
+Housing type,Single-family house,2016,2,2016 Q2,2016-04-01,92.64
+Housing type,Condo / apartment,2016,2,2016 Q2,2016-04-01,91.77
+Price tier,Affordable (economy & social),2016,2,2016 Q2,2016-04-01,94.38
+Price tier,Mid-range & residential,2016,2,2016 Q2,2016-04-01,91.02
+Metro area,Mexico City metro,2016,2,2016 Q2,2016-04-01,90.11
+Metro area,Guadalajara metro,2016,2,2016 Q2,2016-04-01,91.97
+Metro area,Monterrey metro,2016,2,2016 Q2,2016-04-01,91.45
+Metro area,Puebla-Tlaxcala metro,2016,2,2016 Q2,2016-04-01,92.29
+Metro area,Toluca metro,2016,2,2016 Q2,2016-04-01,92.65
+Metro area,Tijuana metro,2016,2,2016 Q2,2016-04-01,92.91
+Metro area,León metro,2016,2,2016 Q2,2016-04-01,92.51
+Metro area,Querétaro metro,2016,2,2016 Q2,2016-04-01,93.11
+National,National,2016,3,2016 Q3,2016-07-01,93.63
+Condition,New homes,2016,3,2016 Q3,2016-07-01,93.55
+Condition,Used homes,2016,3,2016 Q3,2016-07-01,93.71
+Housing type,Single-family house,2016,3,2016 Q3,2016-07-01,94.01
+Housing type,Condo / apartment,2016,3,2016 Q3,2016-07-01,93.19
+Price tier,Affordable (economy & social),2016,3,2016 Q3,2016-07-01,95.41
+Price tier,Mid-range & residential,2016,3,2016 Q3,2016-07-01,92.62
+Metro area,Mexico City metro,2016,3,2016 Q3,2016-07-01,91.96
+Metro area,Guadalajara metro,2016,3,2016 Q3,2016-07-01,93.0
+Metro area,Monterrey metro,2016,3,2016 Q3,2016-07-01,92.89
+Metro area,Puebla-Tlaxcala metro,2016,3,2016 Q3,2016-07-01,93.58
+Metro area,Toluca metro,2016,3,2016 Q3,2016-07-01,93.77
+Metro area,Tijuana metro,2016,3,2016 Q3,2016-07-01,94.08
+Metro area,León metro,2016,3,2016 Q3,2016-07-01,93.7
+Metro area,Querétaro metro,2016,3,2016 Q3,2016-07-01,94.25
+National,National,2016,4,2016 Q4,2016-10-01,94.62
+Condition,New homes,2016,4,2016 Q4,2016-10-01,94.52
+Condition,Used homes,2016,4,2016 Q4,2016-10-01,94.73
+Housing type,Single-family house,2016,4,2016 Q4,2016-10-01,94.94
+Housing type,Condo / apartment,2016,4,2016 Q4,2016-10-01,94.26
+Price tier,Affordable (economy & social),2016,4,2016 Q4,2016-10-01,96.0
+Price tier,Mid-range & residential,2016,4,2016 Q4,2016-10-01,93.84
+Metro area,Mexico City metro,2016,4,2016 Q4,2016-10-01,93.41
+Metro area,Guadalajara metro,2016,4,2016 Q4,2016-10-01,93.55
+Metro area,Monterrey metro,2016,4,2016 Q4,2016-10-01,94.01
+Metro area,Puebla-Tlaxcala metro,2016,4,2016 Q4,2016-10-01,94.46
+Metro area,Toluca metro,2016,4,2016 Q4,2016-10-01,94.7
+Metro area,Tijuana metro,2016,4,2016 Q4,2016-10-01,94.76
+Metro area,León metro,2016,4,2016 Q4,2016-10-01,94.5
+Metro area,Querétaro metro,2016,4,2016 Q4,2016-10-01,95.02
+National,National,2017,1,2017 Q1,2017-01-01,97.15
+Condition,New homes,2017,1,2017 Q1,2017-01-01,97.12
+Condition,Used homes,2017,1,2017 Q1,2017-01-01,97.18
+Housing type,Single-family house,2017,1,2017 Q1,2017-01-01,97.39
+Housing type,Condo / apartment,2017,1,2017 Q1,2017-01-01,96.88
+Price tier,Affordable (economy & social),2017,1,2017 Q1,2017-01-01,97.95
+Price tier,Mid-range & residential,2017,1,2017 Q1,2017-01-01,96.69
+Metro area,Mexico City metro,2017,1,2017 Q1,2017-01-01,96.38
+Metro area,Guadalajara metro,2017,1,2017 Q1,2017-01-01,96.34
+Metro area,Monterrey metro,2017,1,2017 Q1,2017-01-01,96.76
+Metro area,Puebla-Tlaxcala metro,2017,1,2017 Q1,2017-01-01,96.99
+Metro area,Toluca metro,2017,1,2017 Q1,2017-01-01,97.19
+Metro area,Tijuana metro,2017,1,2017 Q1,2017-01-01,97.11
+Metro area,León metro,2017,1,2017 Q1,2017-01-01,96.88
+Metro area,Querétaro metro,2017,1,2017 Q1,2017-01-01,97.37
+National,National,2017,2,2017 Q2,2017-04-01,99.11
+Condition,New homes,2017,2,2017 Q2,2017-04-01,99.13
+Condition,Used homes,2017,2,2017 Q2,2017-04-01,99.1
+Housing type,Single-family house,2017,2,2017 Q2,2017-04-01,99.24
+Housing type,Condo / apartment,2017,2,2017 Q2,2017-04-01,98.97
+Price tier,Affordable (economy & social),2017,2,2017 Q2,2017-04-01,99.34
+Price tier,Mid-range & residential,2017,2,2017 Q2,2017-04-01,98.99
+Metro area,Mexico City metro,2017,2,2017 Q2,2017-04-01,98.9
+Metro area,Guadalajara metro,2017,2,2017 Q2,2017-04-01,98.67
+Metro area,Monterrey metro,2017,2,2017 Q2,2017-04-01,98.98
+Metro area,Puebla-Tlaxcala metro,2017,2,2017 Q2,2017-04-01,99.01
+Metro area,Toluca metro,2017,2,2017 Q2,2017-04-01,98.98
+Metro area,Tijuana metro,2017,2,2017 Q2,2017-04-01,99.07
+Metro area,León metro,2017,2,2017 Q2,2017-04-01,98.84
+Metro area,Querétaro metro,2017,2,2017 Q2,2017-04-01,99.13
+National,National,2017,3,2017 Q3,2017-07-01,101.0
+Condition,New homes,2017,3,2017 Q3,2017-07-01,100.98
+Condition,Used homes,2017,3,2017 Q3,2017-07-01,101.02
+Housing type,Single-family house,2017,3,2017 Q3,2017-07-01,100.92
+Housing type,Condo / apartment,2017,3,2017 Q3,2017-07-01,101.09
+Price tier,Affordable (economy & social),2017,3,2017 Q3,2017-07-01,100.67
+Price tier,Mid-range & residential,2017,3,2017 Q3,2017-07-01,101.19
+Metro area,Mexico City metro,2017,3,2017 Q3,2017-07-01,101.36
+Metro area,Guadalajara metro,2017,3,2017 Q3,2017-07-01,101.3
+Metro area,Monterrey metro,2017,3,2017 Q3,2017-07-01,101.04
+Metro area,Puebla-Tlaxcala metro,2017,3,2017 Q3,2017-07-01,100.97
+Metro area,Toluca metro,2017,3,2017 Q3,2017-07-01,101.02
+Metro area,Tijuana metro,2017,3,2017 Q3,2017-07-01,100.88
+Metro area,León metro,2017,3,2017 Q3,2017-07-01,100.99
+Metro area,Querétaro metro,2017,3,2017 Q3,2017-07-01,100.95
+National,National,2017,4,2017 Q4,2017-10-01,102.74
+Condition,New homes,2017,4,2017 Q4,2017-10-01,102.77
+Condition,Used homes,2017,4,2017 Q4,2017-10-01,102.7
+Housing type,Single-family house,2017,4,2017 Q4,2017-10-01,102.45
+Housing type,Condo / apartment,2017,4,2017 Q4,2017-10-01,103.06
+Price tier,Affordable (economy & social),2017,4,2017 Q4,2017-10-01,102.04
+Price tier,Mid-range & residential,2017,4,2017 Q4,2017-10-01,103.13
+Metro area,Mexico City metro,2017,4,2017 Q4,2017-10-01,103.36
+Metro area,Guadalajara metro,2017,4,2017 Q4,2017-10-01,103.69
+Metro area,Monterrey metro,2017,4,2017 Q4,2017-10-01,103.22
+Metro area,Puebla-Tlaxcala metro,2017,4,2017 Q4,2017-10-01,103.03
+Metro area,Toluca metro,2017,4,2017 Q4,2017-10-01,102.81
+Metro area,Tijuana metro,2017,4,2017 Q4,2017-10-01,102.94
+Metro area,León metro,2017,4,2017 Q4,2017-10-01,103.28
+Metro area,Querétaro metro,2017,4,2017 Q4,2017-10-01,102.54
+National,National,2018,1,2018 Q1,2018-01-01,105.4
+Condition,New homes,2018,1,2018 Q1,2018-01-01,105.45
+Condition,Used homes,2018,1,2018 Q1,2018-01-01,105.34
+Housing type,Single-family house,2018,1,2018 Q1,2018-01-01,104.96
+Housing type,Condo / apartment,2018,1,2018 Q1,2018-01-01,105.9
+Price tier,Affordable (economy & social),2018,1,2018 Q1,2018-01-01,104.46
+Price tier,Mid-range & residential,2018,1,2018 Q1,2018-01-01,105.94
+Metro area,Mexico City metro,2018,1,2018 Q1,2018-01-01,105.97
+Metro area,Guadalajara metro,2018,1,2018 Q1,2018-01-01,107.0
+Metro area,Monterrey metro,2018,1,2018 Q1,2018-01-01,106.12
+Metro area,Puebla-Tlaxcala metro,2018,1,2018 Q1,2018-01-01,105.93
+Metro area,Toluca metro,2018,1,2018 Q1,2018-01-01,105.56
+Metro area,Tijuana metro,2018,1,2018 Q1,2018-01-01,106.03
+Metro area,León metro,2018,1,2018 Q1,2018-01-01,106.18
+Metro area,Querétaro metro,2018,1,2018 Q1,2018-01-01,105.27
+National,National,2018,2,2018 Q2,2018-04-01,107.66
+Condition,New homes,2018,2,2018 Q2,2018-04-01,107.58
+Condition,Used homes,2018,2,2018 Q2,2018-04-01,107.74
+Housing type,Single-family house,2018,2,2018 Q2,2018-04-01,107.08
+Housing type,Condo / apartment,2018,2,2018 Q2,2018-04-01,108.3
+Price tier,Affordable (economy & social),2018,2,2018 Q2,2018-04-01,106.32
+Price tier,Mid-range & residential,2018,2,2018 Q2,2018-04-01,108.41
+Metro area,Mexico City metro,2018,2,2018 Q2,2018-04-01,108.37
+Metro area,Guadalajara metro,2018,2,2018 Q2,2018-04-01,109.9
+Metro area,Monterrey metro,2018,2,2018 Q2,2018-04-01,108.46
+Metro area,Puebla-Tlaxcala metro,2018,2,2018 Q2,2018-04-01,108.29
+Metro area,Toluca metro,2018,2,2018 Q2,2018-04-01,107.95
+Metro area,Tijuana metro,2018,2,2018 Q2,2018-04-01,108.47
+Metro area,León metro,2018,2,2018 Q2,2018-04-01,108.81
+Metro area,Querétaro metro,2018,2,2018 Q2,2018-04-01,107.56
+National,National,2018,3,2018 Q3,2018-07-01,110.08
+Condition,New homes,2018,3,2018 Q3,2018-07-01,109.98
+Condition,Used homes,2018,3,2018 Q3,2018-07-01,110.19
+Housing type,Single-family house,2018,3,2018 Q3,2018-07-01,109.36
+Housing type,Condo / apartment,2018,3,2018 Q3,2018-07-01,110.88
+Price tier,Affordable (economy & social),2018,3,2018 Q3,2018-07-01,108.26
+Price tier,Mid-range & residential,2018,3,2018 Q3,2018-07-01,111.11
+Metro area,Mexico City metro,2018,3,2018 Q3,2018-07-01,111.17
+Metro area,Guadalajara metro,2018,3,2018 Q3,2018-07-01,112.71
+Metro area,Monterrey metro,2018,3,2018 Q3,2018-07-01,111.12
+Metro area,Puebla-Tlaxcala metro,2018,3,2018 Q3,2018-07-01,110.57
+Metro area,Toluca metro,2018,3,2018 Q3,2018-07-01,110.14
+Metro area,Tijuana metro,2018,3,2018 Q3,2018-07-01,110.77
+Metro area,León metro,2018,3,2018 Q3,2018-07-01,111.37
+Metro area,Querétaro metro,2018,3,2018 Q3,2018-07-01,109.8
+National,National,2018,4,2018 Q4,2018-10-01,112.38
+Condition,New homes,2018,4,2018 Q4,2018-10-01,112.31
+Condition,Used homes,2018,4,2018 Q4,2018-10-01,112.45
+Housing type,Single-family house,2018,4,2018 Q4,2018-10-01,111.48
+Housing type,Condo / apartment,2018,4,2018 Q4,2018-10-01,113.39
+Price tier,Affordable (economy & social),2018,4,2018 Q4,2018-10-01,110.19
+Price tier,Mid-range & residential,2018,4,2018 Q4,2018-10-01,113.62
+Metro area,Mexico City metro,2018,4,2018 Q4,2018-10-01,113.78
+Metro area,Guadalajara metro,2018,4,2018 Q4,2018-10-01,115.71
+Metro area,Monterrey metro,2018,4,2018 Q4,2018-10-01,113.54
+Metro area,Puebla-Tlaxcala metro,2018,4,2018 Q4,2018-10-01,112.9
+Metro area,Toluca metro,2018,4,2018 Q4,2018-10-01,111.69
+Metro area,Tijuana metro,2018,4,2018 Q4,2018-10-01,113.22
+Metro area,León metro,2018,4,2018 Q4,2018-10-01,113.71
+Metro area,Querétaro metro,2018,4,2018 Q4,2018-10-01,111.51
+National,National,2019,1,2019 Q1,2019-01-01,115.04
+Condition,New homes,2019,1,2019 Q1,2019-01-01,114.96
+Condition,Used homes,2019,1,2019 Q1,2019-01-01,115.13
+Housing type,Single-family house,2019,1,2019 Q1,2019-01-01,113.83
+Housing type,Condo / apartment,2019,1,2019 Q1,2019-01-01,116.39
+Price tier,Affordable (economy & social),2019,1,2019 Q1,2019-01-01,112.57
+Price tier,Mid-range & residential,2019,1,2019 Q1,2019-01-01,116.43
+Metro area,Mexico City metro,2019,1,2019 Q1,2019-01-01,116.88
+Metro area,Guadalajara metro,2019,1,2019 Q1,2019-01-01,119.15
+Metro area,Monterrey metro,2019,1,2019 Q1,2019-01-01,116.19
+Metro area,Puebla-Tlaxcala metro,2019,1,2019 Q1,2019-01-01,115.35
+Metro area,Toluca metro,2019,1,2019 Q1,2019-01-01,113.74
+Metro area,Tijuana metro,2019,1,2019 Q1,2019-01-01,116.0
+Metro area,León metro,2019,1,2019 Q1,2019-01-01,116.75
+Metro area,Querétaro metro,2019,1,2019 Q1,2019-01-01,113.78
+National,National,2019,2,2019 Q2,2019-04-01,117.58
+Condition,New homes,2019,2,2019 Q2,2019-04-01,117.55
+Condition,Used homes,2019,2,2019 Q2,2019-04-01,117.62
+Housing type,Single-family house,2019,2,2019 Q2,2019-04-01,116.11
+Housing type,Condo / apartment,2019,2,2019 Q2,2019-04-01,119.23
+Price tier,Affordable (economy & social),2019,2,2019 Q2,2019-04-01,114.89
+Price tier,Mid-range & residential,2019,2,2019 Q2,2019-04-01,119.11
+Metro area,Mexico City metro,2019,2,2019 Q2,2019-04-01,119.75
+Metro area,Guadalajara metro,2019,2,2019 Q2,2019-04-01,122.51
+Metro area,Monterrey metro,2019,2,2019 Q2,2019-04-01,118.79
+Metro area,Puebla-Tlaxcala metro,2019,2,2019 Q2,2019-04-01,117.59
+Metro area,Toluca metro,2019,2,2019 Q2,2019-04-01,115.85
+Metro area,Tijuana metro,2019,2,2019 Q2,2019-04-01,118.7
+Metro area,León metro,2019,2,2019 Q2,2019-04-01,119.38
+Metro area,Querétaro metro,2019,2,2019 Q2,2019-04-01,116.01
+National,National,2019,3,2019 Q3,2019-07-01,119.4
+Condition,New homes,2019,3,2019 Q3,2019-07-01,119.49
+Condition,Used homes,2019,3,2019 Q3,2019-07-01,119.27
+Housing type,Single-family house,2019,3,2019 Q3,2019-07-01,117.72
+Housing type,Condo / apartment,2019,3,2019 Q3,2019-07-01,121.28
+Price tier,Affordable (economy & social),2019,3,2019 Q3,2019-07-01,116.78
+Price tier,Mid-range & residential,2019,3,2019 Q3,2019-07-01,120.88
+Metro area,Mexico City metro,2019,3,2019 Q3,2019-07-01,120.9
+Metro area,Guadalajara metro,2019,3,2019 Q3,2019-07-01,125.26
+Metro area,Monterrey metro,2019,3,2019 Q3,2019-07-01,120.69
+Metro area,Puebla-Tlaxcala metro,2019,3,2019 Q3,2019-07-01,119.86
+Metro area,Toluca metro,2019,3,2019 Q3,2019-07-01,117.47
+Metro area,Tijuana metro,2019,3,2019 Q3,2019-07-01,121.5
+Metro area,León metro,2019,3,2019 Q3,2019-07-01,121.66
+Metro area,Querétaro metro,2019,3,2019 Q3,2019-07-01,117.87
+National,National,2019,4,2019 Q4,2019-10-01,121.02
+Condition,New homes,2019,4,2019 Q4,2019-10-01,121.22
+Condition,Used homes,2019,4,2019 Q4,2019-10-01,120.76
+Housing type,Single-family house,2019,4,2019 Q4,2019-10-01,119.31
+Housing type,Condo / apartment,2019,4,2019 Q4,2019-10-01,122.94
+Price tier,Affordable (economy & social),2019,4,2019 Q4,2019-10-01,118.36
+Price tier,Mid-range & residential,2019,4,2019 Q4,2019-10-01,122.52
+Metro area,Mexico City metro,2019,4,2019 Q4,2019-10-01,121.77
+Metro area,Guadalajara metro,2019,4,2019 Q4,2019-10-01,127.66
+Metro area,Monterrey metro,2019,4,2019 Q4,2019-10-01,122.64
+Metro area,Puebla-Tlaxcala metro,2019,4,2019 Q4,2019-10-01,121.93
+Metro area,Toluca metro,2019,4,2019 Q4,2019-10-01,119.35
+Metro area,Tijuana metro,2019,4,2019 Q4,2019-10-01,123.9
+Metro area,León metro,2019,4,2019 Q4,2019-10-01,123.89
+Metro area,Querétaro metro,2019,4,2019 Q4,2019-10-01,119.88
+National,National,2020,1,2020 Q1,2020-01-01,123.03
+Condition,New homes,2020,1,2020 Q1,2020-01-01,123.21
+Condition,Used homes,2020,1,2020 Q1,2020-01-01,122.8
+Housing type,Single-family house,2020,1,2020 Q1,2020-01-01,121.43
+Housing type,Condo / apartment,2020,1,2020 Q1,2020-01-01,124.83
+Price tier,Affordable (economy & social),2020,1,2020 Q1,2020-01-01,120.24
+Price tier,Mid-range & residential,2020,1,2020 Q1,2020-01-01,124.61
+Metro area,Mexico City metro,2020,1,2020 Q1,2020-01-01,123.45
+Metro area,Guadalajara metro,2020,1,2020 Q1,2020-01-01,130.2
+Metro area,Monterrey metro,2020,1,2020 Q1,2020-01-01,124.84
+Metro area,Puebla-Tlaxcala metro,2020,1,2020 Q1,2020-01-01,124.03
+Metro area,Toluca metro,2020,1,2020 Q1,2020-01-01,121.35
+Metro area,Tijuana metro,2020,1,2020 Q1,2020-01-01,126.15
+Metro area,León metro,2020,1,2020 Q1,2020-01-01,125.84
+Metro area,Querétaro metro,2020,1,2020 Q1,2020-01-01,121.9
+National,National,2020,2,2020 Q2,2020-04-01,124.42
+Condition,New homes,2020,2,2020 Q2,2020-04-01,124.55
+Condition,Used homes,2020,2,2020 Q2,2020-04-01,124.23
+Housing type,Single-family house,2020,2,2020 Q2,2020-04-01,122.96
+Housing type,Condo / apartment,2020,2,2020 Q2,2020-04-01,126.06
+Price tier,Affordable (economy & social),2020,2,2020 Q2,2020-04-01,121.82
+Price tier,Mid-range & residential,2020,2,2020 Q2,2020-04-01,125.89
+Metro area,Mexico City metro,2020,2,2020 Q2,2020-04-01,123.32
+Metro area,Guadalajara metro,2020,2,2020 Q2,2020-04-01,132.46
+Metro area,Monterrey metro,2020,2,2020 Q2,2020-04-01,126.89
+Metro area,Puebla-Tlaxcala metro,2020,2,2020 Q2,2020-04-01,126.02
+Metro area,Toluca metro,2020,2,2020 Q2,2020-04-01,122.7
+Metro area,Tijuana metro,2020,2,2020 Q2,2020-04-01,128.25
+Metro area,León metro,2020,2,2020 Q2,2020-04-01,127.71
+Metro area,Querétaro metro,2020,2,2020 Q2,2020-04-01,123.25
+National,National,2020,3,2020 Q3,2020-07-01,125.58
+Condition,New homes,2020,3,2020 Q3,2020-07-01,125.53
+Condition,Used homes,2020,3,2020 Q3,2020-07-01,125.59
+Housing type,Single-family house,2020,3,2020 Q3,2020-07-01,124.38
+Housing type,Condo / apartment,2020,3,2020 Q3,2020-07-01,126.92
+Price tier,Affordable (economy & social),2020,3,2020 Q3,2020-07-01,123.54
+Price tier,Mid-range & residential,2020,3,2020 Q3,2020-07-01,126.73
+Metro area,Mexico City metro,2020,3,2020 Q3,2020-07-01,122.38
+Metro area,Guadalajara metro,2020,3,2020 Q3,2020-07-01,134.4
+Metro area,Monterrey metro,2020,3,2020 Q3,2020-07-01,129.05
+Metro area,Puebla-Tlaxcala metro,2020,3,2020 Q3,2020-07-01,127.8
+Metro area,Toluca metro,2020,3,2020 Q3,2020-07-01,123.49
+Metro area,Tijuana metro,2020,3,2020 Q3,2020-07-01,130.44
+Metro area,León metro,2020,3,2020 Q3,2020-07-01,129.55
+Metro area,Querétaro metro,2020,3,2020 Q3,2020-07-01,124.13
+National,National,2020,4,2020 Q4,2020-10-01,127.53
+Condition,New homes,2020,4,2020 Q4,2020-10-01,127.22
+Condition,Used homes,2020,4,2020 Q4,2020-10-01,127.85
+Housing type,Single-family house,2020,4,2020 Q4,2020-10-01,126.36
+Housing type,Condo / apartment,2020,4,2020 Q4,2020-10-01,128.84
+Price tier,Affordable (economy & social),2020,4,2020 Q4,2020-10-01,125.8
+Price tier,Mid-range & residential,2020,4,2020 Q4,2020-10-01,128.51
+Metro area,Mexico City metro,2020,4,2020 Q4,2020-10-01,122.96
+Metro area,Guadalajara metro,2020,4,2020 Q4,2020-10-01,137.21
+Metro area,Monterrey metro,2020,4,2020 Q4,2020-10-01,131.39
+Metro area,Puebla-Tlaxcala metro,2020,4,2020 Q4,2020-10-01,130.35
+Metro area,Toluca metro,2020,4,2020 Q4,2020-10-01,124.81
+Metro area,Tijuana metro,2020,4,2020 Q4,2020-10-01,133.67
+Metro area,León metro,2020,4,2020 Q4,2020-10-01,131.45
+Metro area,Querétaro metro,2020,4,2020 Q4,2020-10-01,125.76
+National,National,2021,1,2021 Q1,2021-01-01,131.08
+Condition,New homes,2021,1,2021 Q1,2021-01-01,130.57
+Condition,Used homes,2021,1,2021 Q1,2021-01-01,131.63
+Housing type,Single-family house,2021,1,2021 Q1,2021-01-01,129.9
+Housing type,Condo / apartment,2021,1,2021 Q1,2021-01-01,132.4
+Price tier,Affordable (economy & social),2021,1,2021 Q1,2021-01-01,129.6
+Price tier,Mid-range & residential,2021,1,2021 Q1,2021-01-01,131.91
+Metro area,Mexico City metro,2021,1,2021 Q1,2021-01-01,125.37
+Metro area,Guadalajara metro,2021,1,2021 Q1,2021-01-01,141.4
+Metro area,Monterrey metro,2021,1,2021 Q1,2021-01-01,135.19
+Metro area,Puebla-Tlaxcala metro,2021,1,2021 Q1,2021-01-01,134.1
+Metro area,Toluca metro,2021,1,2021 Q1,2021-01-01,128.21
+Metro area,Tijuana metro,2021,1,2021 Q1,2021-01-01,138.18
+Metro area,León metro,2021,1,2021 Q1,2021-01-01,134.49
+Metro area,Querétaro metro,2021,1,2021 Q1,2021-01-01,129.29
+National,National,2021,2,2021 Q2,2021-04-01,134.26
+Condition,New homes,2021,2,2021 Q2,2021-04-01,133.71
+Condition,Used homes,2021,2,2021 Q2,2021-04-01,134.85
+Housing type,Single-family house,2021,2,2021 Q2,2021-04-01,132.95
+Housing type,Condo / apartment,2021,2,2021 Q2,2021-04-01,135.72
+Price tier,Affordable (economy & social),2021,2,2021 Q2,2021-04-01,132.92
+Price tier,Mid-range & residential,2021,2,2021 Q2,2021-04-01,135.01
+Metro area,Mexico City metro,2021,2,2021 Q2,2021-04-01,128.07
+Metro area,Guadalajara metro,2021,2,2021 Q2,2021-04-01,144.85
+Metro area,Monterrey metro,2021,2,2021 Q2,2021-04-01,138.34
+Metro area,Puebla-Tlaxcala metro,2021,2,2021 Q2,2021-04-01,137.5
+Metro area,Toluca metro,2021,2,2021 Q2,2021-04-01,131.04
+Metro area,Tijuana metro,2021,2,2021 Q2,2021-04-01,142.19
+Metro area,León metro,2021,2,2021 Q2,2021-04-01,136.97
+Metro area,Querétaro metro,2021,2,2021 Q2,2021-04-01,132.38
+National,National,2021,3,2021 Q3,2021-07-01,136.64
+Condition,New homes,2021,3,2021 Q3,2021-07-01,136.32
+Condition,Used homes,2021,3,2021 Q3,2021-07-01,136.97
+Housing type,Single-family house,2021,3,2021 Q3,2021-07-01,135.09
+Housing type,Condo / apartment,2021,3,2021 Q3,2021-07-01,138.38
+Price tier,Affordable (economy & social),2021,3,2021 Q3,2021-07-01,134.92
+Price tier,Mid-range & residential,2021,3,2021 Q3,2021-07-01,137.62
+Metro area,Mexico City metro,2021,3,2021 Q3,2021-07-01,130.52
+Metro area,Guadalajara metro,2021,3,2021 Q3,2021-07-01,147.76
+Metro area,Monterrey metro,2021,3,2021 Q3,2021-07-01,140.47
+Metro area,Puebla-Tlaxcala metro,2021,3,2021 Q3,2021-07-01,140.07
+Metro area,Toluca metro,2021,3,2021 Q3,2021-07-01,132.72
+Metro area,Tijuana metro,2021,3,2021 Q3,2021-07-01,145.53
+Metro area,León metro,2021,3,2021 Q3,2021-07-01,138.51
+Metro area,Querétaro metro,2021,3,2021 Q3,2021-07-01,134.33
+National,National,2021,4,2021 Q4,2021-10-01,138.39
+Condition,New homes,2021,4,2021 Q4,2021-10-01,138.42
+Condition,Used homes,2021,4,2021 Q4,2021-10-01,138.3
+Housing type,Single-family house,2021,4,2021 Q4,2021-10-01,136.78
+Housing type,Condo / apartment,2021,4,2021 Q4,2021-10-01,140.2
+Price tier,Affordable (economy & social),2021,4,2021 Q4,2021-10-01,136.42
+Price tier,Mid-range & residential,2021,4,2021 Q4,2021-10-01,139.51
+Metro area,Mexico City metro,2021,4,2021 Q4,2021-10-01,131.86
+Metro area,Guadalajara metro,2021,4,2021 Q4,2021-10-01,149.27
+Metro area,Monterrey metro,2021,4,2021 Q4,2021-10-01,142.4
+Metro area,Puebla-Tlaxcala metro,2021,4,2021 Q4,2021-10-01,142.11
+Metro area,Toluca metro,2021,4,2021 Q4,2021-10-01,134.03
+Metro area,Tijuana metro,2021,4,2021 Q4,2021-10-01,148.26
+Metro area,León metro,2021,4,2021 Q4,2021-10-01,139.99
+Metro area,Querétaro metro,2021,4,2021 Q4,2021-10-01,135.97
+National,National,2022,1,2022 Q1,2022-01-01,141.2
+Condition,New homes,2022,1,2022 Q1,2022-01-01,141.58
+Condition,Used homes,2022,1,2022 Q1,2022-01-01,140.67
+Housing type,Single-family house,2022,1,2022 Q1,2022-01-01,139.46
+Housing type,Condo / apartment,2022,1,2022 Q1,2022-01-01,143.15
+Price tier,Affordable (economy & social),2022,1,2022 Q1,2022-01-01,139.28
+Price tier,Mid-range & residential,2022,1,2022 Q1,2022-01-01,142.29
+Metro area,Mexico City metro,2022,1,2022 Q1,2022-01-01,133.42
+Metro area,Guadalajara metro,2022,1,2022 Q1,2022-01-01,152.43
+Metro area,Monterrey metro,2022,1,2022 Q1,2022-01-01,145.74
+Metro area,Puebla-Tlaxcala metro,2022,1,2022 Q1,2022-01-01,145.21
+Metro area,Toluca metro,2022,1,2022 Q1,2022-01-01,136.11
+Metro area,Tijuana metro,2022,1,2022 Q1,2022-01-01,152.67
+Metro area,León metro,2022,1,2022 Q1,2022-01-01,143.17
+Metro area,Querétaro metro,2022,1,2022 Q1,2022-01-01,138.78
+National,National,2022,2,2022 Q2,2022-04-01,145.06
+Condition,New homes,2022,2,2022 Q2,2022-04-01,145.97
+Condition,Used homes,2022,2,2022 Q2,2022-04-01,143.89
+Housing type,Single-family house,2022,2,2022 Q2,2022-04-01,143.18
+Housing type,Condo / apartment,2022,2,2022 Q2,2022-04-01,147.16
+Price tier,Affordable (economy & social),2022,2,2022 Q2,2022-04-01,143.12
+Price tier,Mid-range & residential,2022,2,2022 Q2,2022-04-01,146.15
+Metro area,Mexico City metro,2022,2,2022 Q2,2022-04-01,136.42
+Metro area,Guadalajara metro,2022,2,2022 Q2,2022-04-01,156.97
+Metro area,Monterrey metro,2022,2,2022 Q2,2022-04-01,149.64
+Metro area,Puebla-Tlaxcala metro,2022,2,2022 Q2,2022-04-01,148.88
+Metro area,Toluca metro,2022,2,2022 Q2,2022-04-01,138.69
+Metro area,Tijuana metro,2022,2,2022 Q2,2022-04-01,158.69
+Metro area,León metro,2022,2,2022 Q2,2022-04-01,147.04
+Metro area,Querétaro metro,2022,2,2022 Q2,2022-04-01,142.48
+National,National,2022,3,2022 Q3,2022-07-01,149.53
+Condition,New homes,2022,3,2022 Q3,2022-07-01,150.97
+Condition,Used homes,2022,3,2022 Q3,2022-07-01,147.74
+Housing type,Single-family house,2022,3,2022 Q3,2022-07-01,147.58
+Housing type,Condo / apartment,2022,3,2022 Q3,2022-07-01,151.71
+Price tier,Affordable (economy & social),2022,3,2022 Q3,2022-07-01,147.35
+Price tier,Mid-range & residential,2022,3,2022 Q3,2022-07-01,150.77
+Metro area,Mexico City metro,2022,3,2022 Q3,2022-07-01,140.44
+Metro area,Guadalajara metro,2022,3,2022 Q3,2022-07-01,162.05
+Metro area,Monterrey metro,2022,3,2022 Q3,2022-07-01,154.0
+Metro area,Puebla-Tlaxcala metro,2022,3,2022 Q3,2022-07-01,152.25
+Metro area,Toluca metro,2022,3,2022 Q3,2022-07-01,141.7
+Metro area,Tijuana metro,2022,3,2022 Q3,2022-07-01,164.91
+Metro area,León metro,2022,3,2022 Q3,2022-07-01,150.73
+Metro area,Querétaro metro,2022,3,2022 Q3,2022-07-01,147.11
+National,National,2022,4,2022 Q4,2022-10-01,152.69
+Condition,New homes,2022,4,2022 Q4,2022-10-01,154.76
+Condition,Used homes,2022,4,2022 Q4,2022-10-01,150.14
+Housing type,Single-family house,2022,4,2022 Q4,2022-10-01,150.8
+Housing type,Condo / apartment,2022,4,2022 Q4,2022-10-01,154.81
+Price tier,Affordable (economy & social),2022,4,2022 Q4,2022-10-01,150.44
+Price tier,Mid-range & residential,2022,4,2022 Q4,2022-10-01,153.96
+Metro area,Mexico City metro,2022,4,2022 Q4,2022-10-01,143.04
+Metro area,Guadalajara metro,2022,4,2022 Q4,2022-10-01,166.22
+Metro area,Monterrey metro,2022,4,2022 Q4,2022-10-01,157.13
+Metro area,Puebla-Tlaxcala metro,2022,4,2022 Q4,2022-10-01,153.25
+Metro area,Toluca metro,2022,4,2022 Q4,2022-10-01,142.49
+Metro area,Tijuana metro,2022,4,2022 Q4,2022-10-01,170.04
+Metro area,León metro,2022,4,2022 Q4,2022-10-01,153.01
+Metro area,Querétaro metro,2022,4,2022 Q4,2022-10-01,150.45
+National,National,2023,1,2023 Q1,2023-01-01,157.36
+Condition,New homes,2023,1,2023 Q1,2023-01-01,160.09
+Condition,Used homes,2023,1,2023 Q1,2023-01-01,154.04
+Housing type,Single-family house,2023,1,2023 Q1,2023-01-01,155.5
+Housing type,Condo / apartment,2023,1,2023 Q1,2023-01-01,159.45
+Price tier,Affordable (economy & social),2023,1,2023 Q1,2023-01-01,154.88
+Price tier,Mid-range & residential,2023,1,2023 Q1,2023-01-01,158.77
+Metro area,Mexico City metro,2023,1,2023 Q1,2023-01-01,147.74
+Metro area,Guadalajara metro,2023,1,2023 Q1,2023-01-01,171.66
+Metro area,Monterrey metro,2023,1,2023 Q1,2023-01-01,161.83
+Metro area,Puebla-Tlaxcala metro,2023,1,2023 Q1,2023-01-01,155.87
+Metro area,Toluca metro,2023,1,2023 Q1,2023-01-01,145.23
+Metro area,Tijuana metro,2023,1,2023 Q1,2023-01-01,175.86
+Metro area,León metro,2023,1,2023 Q1,2023-01-01,156.73
+Metro area,Querétaro metro,2023,1,2023 Q1,2023-01-01,156.93
+National,National,2023,2,2023 Q2,2023-04-01,161.39
+Condition,New homes,2023,2,2023 Q2,2023-04-01,164.57
+Condition,Used homes,2023,2,2023 Q2,2023-04-01,157.53
+Housing type,Single-family house,2023,2,2023 Q2,2023-04-01,159.75
+Housing type,Condo / apartment,2023,2,2023 Q2,2023-04-01,163.23
+Price tier,Affordable (economy & social),2023,2,2023 Q2,2023-04-01,158.55
+Price tier,Mid-range & residential,2023,2,2023 Q2,2023-04-01,163.0
+Metro area,Mexico City metro,2023,2,2023 Q2,2023-04-01,150.94
+Metro area,Guadalajara metro,2023,2,2023 Q2,2023-04-01,175.9
+Metro area,Monterrey metro,2023,2,2023 Q2,2023-04-01,166.68
+Metro area,Puebla-Tlaxcala metro,2023,2,2023 Q2,2023-04-01,158.57
+Metro area,Toluca metro,2023,2,2023 Q2,2023-04-01,147.68
+Metro area,Tijuana metro,2023,2,2023 Q2,2023-04-01,180.69
+Metro area,León metro,2023,2,2023 Q2,2023-04-01,160.0
+Metro area,Querétaro metro,2023,2,2023 Q2,2023-04-01,162.97
+National,National,2023,3,2023 Q3,2023-07-01,164.73
+Condition,New homes,2023,3,2023 Q3,2023-07-01,168.24
+Condition,Used homes,2023,3,2023 Q3,2023-07-01,160.47
+Housing type,Single-family house,2023,3,2023 Q3,2023-07-01,163.32
+Housing type,Condo / apartment,2023,3,2023 Q3,2023-07-01,166.32
+Price tier,Affordable (economy & social),2023,3,2023 Q3,2023-07-01,162.19
+Price tier,Mid-range & residential,2023,3,2023 Q3,2023-07-01,166.17
+Metro area,Mexico City metro,2023,3,2023 Q3,2023-07-01,152.66
+Metro area,Guadalajara metro,2023,3,2023 Q3,2023-07-01,179.26
+Metro area,Monterrey metro,2023,3,2023 Q3,2023-07-01,171.25
+Metro area,Puebla-Tlaxcala metro,2023,3,2023 Q3,2023-07-01,161.89
+Metro area,Toluca metro,2023,3,2023 Q3,2023-07-01,149.96
+Metro area,Tijuana metro,2023,3,2023 Q3,2023-07-01,186.3
+Metro area,León metro,2023,3,2023 Q3,2023-07-01,163.62
+Metro area,Querétaro metro,2023,3,2023 Q3,2023-07-01,167.85
+National,National,2023,4,2023 Q4,2023-10-01,167.96
+Condition,New homes,2023,4,2023 Q4,2023-10-01,171.88
+Condition,Used homes,2023,4,2023 Q4,2023-10-01,163.19
+Housing type,Single-family house,2023,4,2023 Q4,2023-10-01,166.49
+Housing type,Condo / apartment,2023,4,2023 Q4,2023-10-01,169.62
+Price tier,Affordable (economy & social),2023,4,2023 Q4,2023-10-01,166.04
+Price tier,Mid-range & residential,2023,4,2023 Q4,2023-10-01,169.05
+Metro area,Mexico City metro,2023,4,2023 Q4,2023-10-01,154.2
+Metro area,Guadalajara metro,2023,4,2023 Q4,2023-10-01,182.97
+Metro area,Monterrey metro,2023,4,2023 Q4,2023-10-01,175.66
+Metro area,Puebla-Tlaxcala metro,2023,4,2023 Q4,2023-10-01,165.52
+Metro area,Toluca metro,2023,4,2023 Q4,2023-10-01,152.24
+Metro area,Tijuana metro,2023,4,2023 Q4,2023-10-01,191.58
+Metro area,León metro,2023,4,2023 Q4,2023-10-01,167.3
+Metro area,Querétaro metro,2023,4,2023 Q4,2023-10-01,171.49
+National,National,2024,1,2024 Q1,2024-01-01,172.62
+Condition,New homes,2024,1,2024 Q1,2024-01-01,176.93
+Condition,Used homes,2024,1,2024 Q1,2024-01-01,167.36
+Housing type,Single-family house,2024,1,2024 Q1,2024-01-01,170.98
+Housing type,Condo / apartment,2024,1,2024 Q1,2024-01-01,174.45
+Price tier,Affordable (economy & social),2024,1,2024 Q1,2024-01-01,171.17
+Price tier,Mid-range & residential,2024,1,2024 Q1,2024-01-01,173.44
+Metro area,Mexico City metro,2024,1,2024 Q1,2024-01-01,157.84
+Metro area,Guadalajara metro,2024,1,2024 Q1,2024-01-01,187.67
+Metro area,Monterrey metro,2024,1,2024 Q1,2024-01-01,181.22
+Metro area,Puebla-Tlaxcala metro,2024,1,2024 Q1,2024-01-01,172.14
+Metro area,Toluca metro,2024,1,2024 Q1,2024-01-01,156.35
+Metro area,Tijuana metro,2024,1,2024 Q1,2024-01-01,198.26
+Metro area,León metro,2024,1,2024 Q1,2024-01-01,172.94
+Metro area,Querétaro metro,2024,1,2024 Q1,2024-01-01,175.74
+National,National,2024,2,2024 Q2,2024-04-01,176.21
+Condition,New homes,2024,2,2024 Q2,2024-04-01,180.83
+Condition,Used homes,2024,2,2024 Q2,2024-04-01,170.57
+Housing type,Single-family house,2024,2,2024 Q2,2024-04-01,174.29
+Housing type,Condo / apartment,2024,2,2024 Q2,2024-04-01,178.36
+Price tier,Affordable (economy & social),2024,2,2024 Q2,2024-04-01,175.5
+Price tier,Mid-range & residential,2024,2,2024 Q2,2024-04-01,176.61
+Metro area,Mexico City metro,2024,2,2024 Q2,2024-04-01,160.42
+Metro area,Guadalajara metro,2024,2,2024 Q2,2024-04-01,191.9
+Metro area,Monterrey metro,2024,2,2024 Q2,2024-04-01,185.48
+Metro area,Puebla-Tlaxcala metro,2024,2,2024 Q2,2024-04-01,178.05
+Metro area,Toluca metro,2024,2,2024 Q2,2024-04-01,159.19
+Metro area,Tijuana metro,2024,2,2024 Q2,2024-04-01,204.23
+Metro area,León metro,2024,2,2024 Q2,2024-04-01,178.08
+Metro area,Querétaro metro,2024,2,2024 Q2,2024-04-01,178.49
+National,National,2024,3,2024 Q3,2024-07-01,179.77
+Condition,New homes,2024,3,2024 Q3,2024-07-01,184.61
+Condition,Used homes,2024,3,2024 Q3,2024-07-01,173.84
+Housing type,Single-family house,2024,3,2024 Q3,2024-07-01,177.69
+Housing type,Condo / apartment,2024,3,2024 Q3,2024-07-01,182.11
+Price tier,Affordable (economy & social),2024,3,2024 Q3,2024-07-01,179.96
+Price tier,Mid-range & residential,2024,3,2024 Q3,2024-07-01,179.66
+Metro area,Mexico City metro,2024,3,2024 Q3,2024-07-01,162.71
+Metro area,Guadalajara metro,2024,3,2024 Q3,2024-07-01,196.87
+Metro area,Monterrey metro,2024,3,2024 Q3,2024-07-01,189.75
+Metro area,Puebla-Tlaxcala metro,2024,3,2024 Q3,2024-07-01,182.46
+Metro area,Toluca metro,2024,3,2024 Q3,2024-07-01,161.3
+Metro area,Tijuana metro,2024,3,2024 Q3,2024-07-01,209.55
+Metro area,León metro,2024,3,2024 Q3,2024-07-01,182.78
+Metro area,Querétaro metro,2024,3,2024 Q3,2024-07-01,181.32
+National,National,2024,4,2024 Q4,2024-10-01,182.64
+Condition,New homes,2024,4,2024 Q4,2024-10-01,187.49
+Condition,Used homes,2024,4,2024 Q4,2024-10-01,176.67
+Housing type,Single-family house,2024,4,2024 Q4,2024-10-01,180.75
+Housing type,Condo / apartment,2024,4,2024 Q4,2024-10-01,184.76
+Price tier,Affordable (economy & social),2024,4,2024 Q4,2024-10-01,183.85
+Price tier,Mid-range & residential,2024,4,2024 Q4,2024-10-01,181.95
+Metro area,Mexico City metro,2024,4,2024 Q4,2024-10-01,163.98
+Metro area,Guadalajara metro,2024,4,2024 Q4,2024-10-01,200.7
+Metro area,Monterrey metro,2024,4,2024 Q4,2024-10-01,193.2
+Metro area,Puebla-Tlaxcala metro,2024,4,2024 Q4,2024-10-01,185.14
+Metro area,Toluca metro,2024,4,2024 Q4,2024-10-01,162.47
+Metro area,Tijuana metro,2024,4,2024 Q4,2024-10-01,214.31
+Metro area,León metro,2024,4,2024 Q4,2024-10-01,186.75
+Metro area,Querétaro metro,2024,4,2024 Q4,2024-10-01,184.2
+National,National,2025,1,2025 Q1,2025-01-01,186.86
+Condition,New homes,2025,1,2025 Q1,2025-01-01,191.85
+Condition,Used homes,2025,1,2025 Q1,2025-01-01,180.71
+Housing type,Single-family house,2025,1,2025 Q1,2025-01-01,185.19
+Housing type,Condo / apartment,2025,1,2025 Q1,2025-01-01,188.72
+Price tier,Affordable (economy & social),2025,1,2025 Q1,2025-01-01,189.11
+Price tier,Mid-range & residential,2025,1,2025 Q1,2025-01-01,185.58
+Metro area,Mexico City metro,2025,1,2025 Q1,2025-01-01,166.01
+Metro area,Guadalajara metro,2025,1,2025 Q1,2025-01-01,206.75
+Metro area,Monterrey metro,2025,1,2025 Q1,2025-01-01,198.3
+Metro area,Puebla-Tlaxcala metro,2025,1,2025 Q1,2025-01-01,189.04
+Metro area,Toluca metro,2025,1,2025 Q1,2025-01-01,164.14
+Metro area,Tijuana metro,2025,1,2025 Q1,2025-01-01,221.07
+Metro area,León metro,2025,1,2025 Q1,2025-01-01,192.07
+Metro area,Querétaro metro,2025,1,2025 Q1,2025-01-01,188.11
+National,National,2025,2,2025 Q2,2025-04-01,191.85
+Condition,New homes,2025,2,2025 Q2,2025-04-01,197.1
+Condition,Used homes,2025,2,2025 Q2,2025-04-01,185.4
+Housing type,Single-family house,2025,2,2025 Q2,2025-04-01,190.34
+Housing type,Condo / apartment,2025,2,2025 Q2,2025-04-01,193.54
+Price tier,Affordable (economy & social),2025,2,2025 Q2,2025-04-01,195.35
+Price tier,Mid-range & residential,2025,2,2025 Q2,2025-04-01,189.87
+Metro area,Mexico City metro,2025,2,2025 Q2,2025-04-01,168.56
+Metro area,Guadalajara metro,2025,2,2025 Q2,2025-04-01,214.25
+Metro area,Monterrey metro,2025,2,2025 Q2,2025-04-01,203.97
+Metro area,Puebla-Tlaxcala metro,2025,2,2025 Q2,2025-04-01,193.43
+Metro area,Toluca metro,2025,2,2025 Q2,2025-04-01,166.49
+Metro area,Tijuana metro,2025,2,2025 Q2,2025-04-01,228.47
+Metro area,León metro,2025,2,2025 Q2,2025-04-01,196.78
+Metro area,Querétaro metro,2025,2,2025 Q2,2025-04-01,192.76
+National,National,2025,3,2025 Q3,2025-07-01,195.89
+Condition,New homes,2025,3,2025 Q3,2025-07-01,201.46
+Condition,Used homes,2025,3,2025 Q3,2025-07-01,189.04
+Housing type,Single-family house,2025,3,2025 Q3,2025-07-01,194.56
+Housing type,Condo / apartment,2025,3,2025 Q3,2025-07-01,197.38
+Price tier,Affordable (economy & social),2025,3,2025 Q3,2025-07-01,200.64
+Price tier,Mid-range & residential,2025,3,2025 Q3,2025-07-01,193.2
+Metro area,Mexico City metro,2025,3,2025 Q3,2025-07-01,170.34
+Metro area,Guadalajara metro,2025,3,2025 Q3,2025-07-01,220.97
+Metro area,Monterrey metro,2025,3,2025 Q3,2025-07-01,208.84
+Metro area,Puebla-Tlaxcala metro,2025,3,2025 Q3,2025-07-01,197.5
+Metro area,Toluca metro,2025,3,2025 Q3,2025-07-01,168.29
+Metro area,Tijuana metro,2025,3,2025 Q3,2025-07-01,234.56
+Metro area,León metro,2025,3,2025 Q3,2025-07-01,200.5
+Metro area,Querétaro metro,2025,3,2025 Q3,2025-07-01,195.92
+National,National,2025,4,2025 Q4,2025-10-01,198.98
+Condition,New homes,2025,4,2025 Q4,2025-10-01,204.94
+Condition,Used homes,2025,4,2025 Q4,2025-10-01,191.66
+Housing type,Single-family house,2025,4,2025 Q4,2025-10-01,197.67
+Housing type,Condo / apartment,2025,4,2025 Q4,2025-10-01,200.44
+Price tier,Affordable (economy & social),2025,4,2025 Q4,2025-10-01,204.7
+Price tier,Mid-range & residential,2025,4,2025 Q4,2025-10-01,195.74
+Metro area,Mexico City metro,2025,4,2025 Q4,2025-10-01,171.86
+Metro area,Guadalajara metro,2025,4,2025 Q4,2025-10-01,226.51
+Metro area,Monterrey metro,2025,4,2025 Q4,2025-10-01,212.62
+Metro area,Puebla-Tlaxcala metro,2025,4,2025 Q4,2025-10-01,201.79
+Metro area,Toluca metro,2025,4,2025 Q4,2025-10-01,169.53
+Metro area,Tijuana metro,2025,4,2025 Q4,2025-10-01,239.85
+Metro area,León metro,2025,4,2025 Q4,2025-10-01,202.92
+Metro area,Querétaro metro,2025,4,2025 Q4,2025-10-01,197.53
+National,National,2026,1,2026 Q1,2026-01-01,202.88
+Condition,New homes,2026,1,2026 Q1,2026-01-01,209.07
+Condition,Used homes,2026,1,2026 Q1,2026-01-01,195.27
+Housing type,Single-family house,2026,1,2026 Q1,2026-01-01,201.86
+Housing type,Condo / apartment,2026,1,2026 Q1,2026-01-01,204.01
+Price tier,Affordable (economy & social),2026,1,2026 Q1,2026-01-01,209.42
+Price tier,Mid-range & residential,2026,1,2026 Q1,2026-01-01,199.17
+Metro area,Mexico City metro,2026,1,2026 Q1,2026-01-01,174.19
+Metro area,Guadalajara metro,2026,1,2026 Q1,2026-01-01,232.16
+Metro area,Monterrey metro,2026,1,2026 Q1,2026-01-01,216.35
+Metro area,Puebla-Tlaxcala metro,2026,1,2026 Q1,2026-01-01,205.96
+Metro area,Toluca metro,2026,1,2026 Q1,2026-01-01,172.33
+Metro area,Tijuana metro,2026,1,2026 Q1,2026-01-01,244.82
+Metro area,León metro,2026,1,2026 Q1,2026-01-01,207.52
+Metro area,Querétaro metro,2026,1,2026 Q1,2026-01-01,200.23
+National,National,2026,2,2026 Q2,2026-04-01,205.87
+Condition,New homes,2026,2,2026 Q2,2026-04-01,212.18
+Condition,Used homes,2026,2,2026 Q2,2026-04-01,198.12
+Housing type,Single-family house,2026,2,2026 Q2,2026-04-01,205.41
+Housing type,Condo / apartment,2026,2,2026 Q2,2026-04-01,206.4
+Price tier,Affordable (economy & social),2026,2,2026 Q2,2026-04-01,213.41
+Price tier,Mid-range & residential,2026,2,2026 Q2,2026-04-01,201.61
+Metro area,Mexico City metro,2026,2,2026 Q2,2026-04-01,175.66
+Metro area,Guadalajara metro,2026,2,2026 Q2,2026-04-01,235.65
+Metro area,Monterrey metro,2026,2,2026 Q2,2026-04-01,219.37
+Metro area,Puebla-Tlaxcala metro,2026,2,2026 Q2,2026-04-01,209.19
+Metro area,Toluca metro,2026,2,2026 Q2,2026-04-01,175.03
+Metro area,Tijuana metro,2026,2,2026 Q2,2026-04-01,248.22
+Metro area,León metro,2026,2,2026 Q2,2026-04-01,212.02
+Metro area,Querétaro metro,2026,2,2026 Q2,2026-04-01,201.96
+National,National,2026,3,2026 Q3,2026-07-01,209.69
+Condition,New homes,2026,3,2026 Q3,2026-07-01,215.92
+Condition,Used homes,2026,3,2026 Q3,2026-07-01,202.05
+Housing type,Single-family house,2026,3,2026 Q3,2026-07-01,209.86
+Housing type,Condo / apartment,2026,3,2026 Q3,2026-07-01,209.51
+Price tier,Affordable (economy & social),2026,3,2026 Q3,2026-07-01,218.29
+Price tier,Mid-range & residential,2026,3,2026 Q3,2026-07-01,204.83
+Metro area,Mexico City metro,2026,3,2026 Q3,2026-07-01,178.41
+Metro area,Guadalajara metro,2026,3,2026 Q3,2026-07-01,239.2
+Metro area,Monterrey metro,2026,3,2026 Q3,2026-07-01,222.96
+Metro area,Puebla-Tlaxcala metro,2026,3,2026 Q3,2026-07-01,212.43
+Metro area,Toluca metro,2026,3,2026 Q3,2026-07-01,178.65
+Metro area,Tijuana metro,2026,3,2026 Q3,2026-07-01,252.27
+Metro area,León metro,2026,3,2026 Q3,2026-07-01,217.42
+Metro area,Querétaro metro,2026,3,2026 Q3,2026-07-01,204.69

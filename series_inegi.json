@@ -1,0 +1,14 @@
+{
+  "_ayuda": "Claves del Banco de Indicadores de INEGI. Búscalas en el Constructor de consultas: https://www.inegi.org.mx/servicios/api_indicadores.html  (INPC > Por objeto del gasto). Deja null las que no tengas.",
+  "general": "628194",
+  "categorias": {
+    "Alimentos, bebidas y tabaco": null,
+    "Ropa, calzado y accesorios": null,
+    "Vivienda": null,
+    "Muebles, aparatos y accesorios domésticos": null,
+    "Salud y cuidado personal": null,
+    "Transporte": null,
+    "Educación y esparcimiento": null,
+    "Otros servicios": null
+  }
+}

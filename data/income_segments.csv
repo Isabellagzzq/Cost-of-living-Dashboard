@@ -1,0 +1,36 @@
+category,segment,monthly_income,source
+National,National average (employed),11046,INEGI ENOE 2T 2026
+National,National median (employed),9460,INEGI ENOE 2T 2026
+National,National household average,25955,INEGI ENIGH 2024
+National,"Formal wage (IMSS, monthly equivalent)",20246,IMSS Sep 2026 ($666.0/día)
+Sex,Men,12173,INEGI ENOE 2T 2026
+Sex,Women,9463,INEGI ENOE 2T 2026
+Formality,Formal worker,14857,INEGI ENOE 2T 2026
+Formality,Informal worker,8294,INEGI ENOE 2T 2026
+Job position,Employers,16994,INEGI ENOE 2T 2026
+Job position,Employees,11356,INEGI ENOE 2T 2026
+Job position,Self-employed,8460,INEGI ENOE 2T 2026
+Education,Incomplete primary,6830,INEGI ENOE 2T 2026
+Education,Primary,8476,INEGI ENOE 2T 2026
+Education,Lower secondary,9741,INEGI ENOE 2T 2026
+Education,Upper secondary & college,13777,INEGI ENOE 2T 2026
+Sector,Services,12186,INEGI ENOE 2T 2026
+Sector,Construction,12056,INEGI ENOE 2T 2026
+Sector,Manufacturing,11244,INEGI ENOE 2T 2026
+Sector,Trade,9683,INEGI ENOE 2T 2026
+Sector,Agriculture,6834,INEGI ENOE 2T 2026
+Age group,Age 15-24,8462,INEGI ENOE 2T 2026
+Age group,Age 35-44,12438,INEGI ENOE 2T 2026
+Age group,Age 65+,7854,INEGI ENOE 2T 2026
+Setting,Urban,12967,INEGI ENOE 2T 2026
+Setting,Rural,9427,INEGI ENOE 2T 2026
+Household income decile,I (lowest 10%),5598,INEGI ENIGH 2024
+Household income decile,II,9432,INEGI ENIGH 2024
+Household income decile,III,12281,INEGI ENIGH 2024
+Household income decile,IV,15081,INEGI ENIGH 2024
+Household income decile,V,18102,INEGI ENIGH 2024
+Household income decile,VI,21533,INEGI ENIGH 2024
+Household income decile,VII,25816,INEGI ENIGH 2024
+Household income decile,VIII,31763,INEGI ENIGH 2024
+Household income decile,IX,41237,INEGI ENIGH 2024
+Household income decile,X (highest 10%),78697,INEGI ENIGH 2024
